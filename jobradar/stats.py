@@ -66,6 +66,10 @@ def record_scan(summary):
         day["by_source"][k] = day["by_source"].get(k, 0) + v
     for k, v in summary.get("by_location", {}).items():
         day["by_location"][k] = day["by_location"].get(k, 0) + v
+    new_jobs = day.setdefault("new_jobs", [])
+    for job in summary.get("new_jobs", [])[:15]:
+        new_jobs.append(job)
+    day["new_jobs"] = new_jobs[-30:]
     for source, st in SOURCE_STATS.items():
         if st.get("last_error"):
             day["source_errors"][source] = st["last_error"]
@@ -121,4 +125,12 @@ def format_daily_summary(day):
     if errors:
         lines += ["", "⚠️ Source failures:"]
         lines += [f"• {src}: {err}" for src, err in errors.items()]
+    new_jobs = d.get("new_jobs", [])
+    if new_jobs:
+        lines += ["", "🧾 New matches today:"]
+        for job in new_jobs[:15]:
+            lines.append(
+                f"• {job.get('title', '?')} — {job.get('company', '?')} "
+                f"({job.get('location', '?')})\n  {job.get('url', '')}"
+            )
     return "\n".join(lines)

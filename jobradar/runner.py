@@ -15,6 +15,7 @@ def scan_once(notify=True):
     rejected = {}
     by_source = {}
     by_location = {}
+    new_jobs = []
 
     for job in fetch_all():
         fetched_count += 1
@@ -46,6 +47,10 @@ def scan_once(notify=True):
                 continue
         save(job)
         new_count += 1
+        new_jobs.append({
+            "title": job.title, "company": job.company,
+            "location": job.location, "url": job.url,
+        })
         print(f"[NEW] {job.title} — {job.company} ({job.location})")
 
     summary = {
@@ -57,6 +62,7 @@ def scan_once(notify=True):
         "rejected": rejected,
         "by_source": by_source,
         "by_location": by_location,
+        "new_jobs": new_jobs,
     }
     job_stats.record_scan(summary)
     if notify:
