@@ -1,0 +1,45 @@
+{
+  "locations": [
+    "Gurugram",
+    "Gurgaon",
+    "Noida",
+    "Greater Noida",
+    "Delhi",
+    "Faridabad",
+    "Ghaziabad"
+  ],
+  "roles": [
+    "software developer",
+    "software engineer",
+    "frontend developer",
+    "front end developer",
+    "react.js developer",
+    "react developer",
+    "javascript developer",
+    "mern stack developer",
+    "mern developer",
+    "full stack developer",
+    "full-stack developer",
+    "web developer",
+    "python developer",
+    "ai application developer",
+    "junior software developer",
+    "associate software engineer"
+  ],
+  "include_remote": true,
+  "max_experience_years": 1,
+  "exclude_keywords": [
+    "senior",
+    "sr.",
+    "sr ",
+    "staff",
+    "principal",
+    "lead",
+    "manager",
+    "director",
+    "head of",
+    "8+ years",
+    "10+ years"
+  ],
+  "min_title_match_score": 1
+}
