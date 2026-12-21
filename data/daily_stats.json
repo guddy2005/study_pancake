@@ -1,30 +1,30 @@
 {
   "days": {
     "2026-12-21": {
-      "fetched": 4538,
-      "matched": 6,
+      "fetched": 9065,
+      "matched": 12,
       "new": 6,
       "invalid_urls": 0,
-      "duplicates": 0,
+      "duplicates": 6,
       "rejected": {
-        "role": 1726,
-        "excluded_keyword": 2550,
-        "location": 196,
-        "experience": 60
+        "role": 3425,
+        "excluded_keyword": 5107,
+        "location": 388,
+        "experience": 133
       },
       "by_source": {
-        "greenhouse": 3675,
-        "lever": 322,
-        "arbeitnow": 300,
-        "himalayas": 100,
-        "jobicy": 29,
-        "remoteok": 99,
+        "greenhouse": 7353,
+        "lever": 643,
+        "arbeitnow": 600,
+        "himalayas": 200,
+        "jobicy": 58,
+        "remoteok": 198,
         "remotive": 13
       },
       "by_location": {
-        "Bangalore": 2,
-        "Bengaluru": 3,
-        "Remote": 1
+        "Bangalore": 4,
+        "Bengaluru": 6,
+        "Remote": 2
       },
       "source_errors": {},
       "new_jobs": [
