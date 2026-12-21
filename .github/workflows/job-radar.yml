@@ -1,0 +1,58 @@
+name: NCR Job Radar
+
+on:
+  schedule:
+    - cron: '*/30 * * * *'  # every 30 minutes, UTC
+  workflow_dispatch:        # manual trigger from the Actions tab
+
+# Prevent overlapping scans so the SQLite cache is never written concurrently.
+concurrency:
+  group: job-radar
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Restore job database
+        uses: actions/cache/restore@v4
+        with:
+          # Cache the whole data/ dir: jobs.db plus the Remotive throttle timestamp.
+          path: data
+          # Unique key per run; restore-keys prefix always picks the most recent save.
+          key: jobradar-db-${{ github.run_id }}
+          restore-keys: |
+            jobradar-db-
+
+      - name: Scan for jobs
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          mkdir -p data logs
+          if [ -f data/jobs.db ]; then
+            python -m jobradar.cli once
+          else
+            echo "No database found — running baseline so existing jobs do not trigger alerts."
+            python -m jobradar.cli baseline
+          fi
+
+      - name: Save job database
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: data
+          key: jobradar-db-${{ github.run_id }}
