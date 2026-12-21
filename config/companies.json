@@ -7,7 +7,30 @@
     "coinbase",
     "gitlab",
     "vercel",
-    "reddit"
+    "reddit",
+    "devrev",
+    "groww",
+    "slice",
+    "porter",
+    "tcs",
+    "mongodb",
+    "elastic",
+    "datadog",
+    "canonical",
+    "planetscale",
+    "algolia",
+    "mozilla",
+    "khanacademy",
+    "turing",
+    "remote"
   ],
-  "lever": []
+  "lever": [
+    "zeta",
+    "cred",
+    "paytm",
+    "meesho",
+    "porter",
+    "neon",
+    "toptal"
+  ]
 }

@@ -8,13 +8,17 @@ from .notify import send_telegram
 
 def search_links():
     roles = [
-        "Software Developer", "React Developer", "MERN Developer",
-        "Frontend Developer", "Full Stack Developer", "JavaScript Developer",
-        "Python Developer", "AI Application Developer"
+        "Software Developer", "Software Engineer", "React Developer",
+        "MERN Developer", "Frontend Developer", "Full Stack Developer",
+        "JavaScript Developer", "Python Developer", "AI Application Developer",
+        "Backend Developer", "Application Developer", "UI Developer",
+        "Graduate Engineer Trainee", "Associate Software Engineer"
     ]
-    places = ["Noida", "Greater Noida", "Gurugram", "Delhi NCR"]
+    places = ["Noida", "Greater Noida", "Gurugram", "Delhi NCR",
+              "Bengaluru", "Hyderabad", "Pune", "Remote India"]
     sites = ["linkedin.com/jobs", "naukri.com", "indeed.com", "wellfound.com/jobs",
-             "cutshort.io", "instahyre.com"]
+             "cutshort.io", "instahyre.com", "internshala.com", "foundit.in",
+             "shine.com", "freshersworld.com"]
     print("Targeted browser searches (open manually; these sites are not scraped):")
     for place in places:
         for role in roles:

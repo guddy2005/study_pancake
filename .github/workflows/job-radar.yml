@@ -5,10 +5,14 @@ on:
     - cron: '*/30 * * * *'  # every 30 minutes, UTC
   workflow_dispatch:        # manual trigger from the Actions tab
 
-# Prevent overlapping scans so the SQLite cache is never written concurrently.
+# Prevent overlapping scans so the database is never written concurrently.
 concurrency:
   group: job-radar
   cancel-in-progress: false
+
+# Needed to push the SQLite database to the job-radar-data branch.
+permissions:
+  contents: write
 
 jobs:
   scan:
@@ -27,15 +31,23 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt
 
-      - name: Restore job database
-        uses: actions/cache/restore@v4
-        with:
-          # Cache the whole data/ dir: jobs.db plus the Remotive throttle timestamp.
-          path: data
-          # Unique key per run; restore-keys prefix always picks the most recent save.
-          key: jobradar-db-${{ github.run_id }}
-          restore-keys: |
-            jobradar-db-
+      - name: Restore database from data branch
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          mkdir -p data
+          AUTH=$(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)
+          rm -rf /tmp/jr-data
+          # Public repos clone anonymously; private repos need the token header.
+          git -c http.https://github.com/.extraheader="AUTHORIZATION: basic $AUTH" \
+              clone --depth 1 --branch job-radar-data \
+              "https://github.com/${{ github.repository }}.git" /tmp/jr-data || true
+          if [ -d /tmp/jr-data/data ]; then
+            cp -a /tmp/jr-data/data/. data/
+            echo "Restored database from job-radar-data branch"
+          else
+            echo "No data branch yet — first run will baseline."
+          fi
 
       - name: Scan for jobs
         env:
@@ -50,9 +62,31 @@ jobs:
             python -m jobradar.cli baseline
           fi
 
-      - name: Save job database
+      - name: Persist database to data branch
         if: always()
-        uses: actions/cache/save@v4
-        with:
-          path: data
-          key: jobradar-db-${{ github.run_id }}
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -e
+          AUTH=$(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)
+          rm -rf /tmp/jr-data
+          mkdir -p /tmp/jr-data
+          cd /tmp/jr-data
+          git init -b job-radar-data
+          git remote add origin "https://github.com/${{ github.repository }}.git"
+          git config http.https://github.com/.extraheader "AUTHORIZATION: basic $AUTH"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch --depth 1 origin job-radar-data || true
+          if git rev-parse --verify FETCH_HEAD >/dev/null 2>&1; then
+            git checkout -B job-radar-data FETCH_HEAD
+          fi
+          mkdir -p data
+          cp -a "${GITHUB_WORKSPACE}/data/." data/
+          git add -A
+          if git diff --cached --quiet; then
+            echo "No database changes to persist"
+            exit 0
+          fi
+          git commit -m "chore: update job radar data [skip ci]"
+          git push origin job-radar-data

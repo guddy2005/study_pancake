@@ -6,7 +6,11 @@
     "Greater Noida",
     "Delhi",
     "Faridabad",
-    "Ghaziabad"
+    "Ghaziabad",
+    "Bengaluru",
+    "Bangalore",
+    "Hyderabad",
+    "Pune"
   ],
   "roles": [
     "software developer",
@@ -24,7 +28,12 @@
     "python developer",
     "ai application developer",
     "junior software developer",
-    "associate software engineer"
+    "associate software engineer",
+    "graduate engineer trainee",
+    "graduate trainee",
+    "application developer",
+    "backend developer",
+    "ui developer"
   ],
   "include_remote": true,
   "max_experience_years": 1,
@@ -38,6 +47,8 @@
     "manager",
     "director",
     "head of",
+    "mid-level",
+    "mid level",
     "8+ years",
     "10+ years"
   ],

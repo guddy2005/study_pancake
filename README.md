@@ -4,15 +4,21 @@ A personal, open-source-style Python job alert tool that checks configured publi
 
 ## What it searches
 
-All sources are free public job feeds — no paid API credentials required.
+All API sources are free public job feeds — no paid credentials required.
 
-- **Arbeitnow public job board API** (no auth; EU-focused but includes remote roles).
-- **Remotive public API** (remote software jobs; polled at most once every 20 hours per its published usage guidance).
-- **Greenhouse public job boards** (configure board tokens for companies you care about).
-- **Lever public postings** (configure site names for companies you care about).
-- More providers can be added in `jobradar/providers.py`.
+**Integrated APIs (verified working):**
+- **Greenhouse public job boards** — 23 company boards configured (Stripe, Airbnb, Figma, Duolingo, Coinbase, GitLab, Vercel, Reddit, DevRev, Groww, Slice, Porter, TCS, MongoDB, Elastic, Datadog, Canonical, PlanetScale, Algolia, Mozilla, Khan Academy, Turing, Remote.com).
+- **Lever public postings** — 7 company sites (Zeta, Cred, Paytm, Meesho, Porter, Neon, Toptal).
+- **Arbeitnow public job board API** — no auth.
+- **Himalayas public job API** — remote jobs with explicit eligible-country lists; cursor-paginated.
+- **Jobicy public remote-jobs API** — geo=india filter.
+- **RemoteOK public JSON API** — prefers direct `apply_url` links.
+- **Remotive public API** — polled at most once every 20 hours per its usage guidance.
 
-This does **not** scrape LinkedIn, Naukri, Indeed, or other sites that prohibit automated access. The project includes a `search_links` command that opens targeted search pages for those sites in your browser. Coverage depends on the APIs and company board IDs you configure; no tool can guarantee every job on every website.
+**Search links only (no permitted free API — not scraped):**
+LinkedIn, Naukri, Indeed, Wellfound, Cutshort, Instahyre, Internshala, Foundit, Shine, Freshersworld — use `python -m jobradar.cli search-links` to open targeted searches in your browser.
+
+This does **not** scrape any site that prohibits automated access. Coverage depends on the boards you configure; no tool can guarantee every job.
 
 ## 1. Setup
 
@@ -50,7 +56,7 @@ TELEGRAM_CHAT_ID=replace_me
 ## 2. Configure job sources
 
 ### Company career pages (Greenhouse / Lever)
-Edit `config/companies.json`. Add public board tokens/site names for employers you want to monitor. Examples below are placeholders; replace them with real public board identifiers from the employer's career page URL.
+Edit `config/companies.json`. Every entry was verified against the live public API — do not add tokens without checking they resolve. Entries may be plain strings or objects with a display name: `{"token": "board_token", "name": "Company"}` (Greenhouse) or `{"site": "site-name", "name": "Company"}` (Lever). To verify a token: `curl "https://boards-api.greenhouse.io/v1/boards/<token>/jobs"` or `curl "https://api.lever.co/v0/postings/<site>?mode=json"`.
 
 ```json
 {
@@ -66,9 +72,10 @@ Lever API: `https://api.lever.co/v0/postings/{site}?mode=json`
 
 ### Preferred roles, locations, and experience
 Edit `config/preferences.json`. Defaults target **fresher / 0–1 year** roles only:
-- Locations: Gurugram/Gurgaon, Noida, Greater Noida, Delhi, Faridabad, Ghaziabad, plus remote roles when `include_remote` is true.
-- Roles: Software Developer/Engineer, Frontend, React.js, JavaScript, MERN, Full Stack, Web, Python, AI Application Developer, Junior and Associate roles.
-- `max_experience_years` (default `1`): jobs whose description demands more than this many years are excluded, as are Senior/Lead/Principal/Manager/Staff titles via `exclude_keywords`.
+- Locations: NCR cities (Gurugram, Noida, Greater Noida, Delhi, Faridabad, Ghaziabad) plus Bengaluru, Hyderabad, Pune, and India-friendly remote roles when `include_remote` is true. Remote roles restricted to the USA/Canada/Europe/etc. are rejected.
+- Roles: Software Developer/Engineer, Frontend, React(.js), JavaScript, MERN, Full Stack, Web, Python, AI Application Developer, Backend, Application, UI Developer, Junior, Associate, Graduate Trainee.
+- `max_experience_years` (default `1`): jobs whose description demands more than this are excluded, as are Senior/Lead/Principal/Manager/Staff/Mid-level titles via `exclude_keywords`. Jobs with no stated experience are labeled **Unknown / not specified** — never auto-labeled as fresher.
+- Jobs older than 14 days are still alerted but flagged with their age in the notification.
 
 ## 3. Run
 
@@ -100,14 +107,15 @@ python -m jobradar.cli search-links
 
 Keep `run` active on your laptop/server for continuous monitoring. It scans immediately at startup, then every 30 minutes. On Linux/WSL, `./scripts/start_background.sh` runs it in the background and `./scripts/stop_background.sh` stops it. Your machine and internet must remain available; a background process alone does not guarantee restart after a reboot or WSL shutdown.
 
-## 4. Data and safety
+## 4. Data, persistence, and monitoring
 
-- SQLite database is stored at `data/jobs.db`.
+- SQLite database is stored at `data/jobs.db` (includes a `dedup_key` column — normalized company+title+location — so the same job found on two sources alerts only once).
+- **GitHub Actions persistence:** the `job-radar-data` branch holds `data/` (database, Remotive throttle, daily stats). Each run restores it before scanning and commits the updated state back with `GITHUB_TOKEN` — no Actions cache eviction risk. The `job-radar` concurrency group prevents overlapping writes.
+- Source health is tracked in `data/source_stats.json` (fetched counts, errors, last success per source) and per-day counters in `data/daily_stats.json`.
+- A **daily Telegram summary** (jobs discovered, new matches, by source/location, experience rejections, source failures) is sent once per day on the first scan of a new day.
 - Only newly discovered matching jobs are sent to Telegram. Use `baseline` on the first run if you want to avoid receiving alerts for every currently-open matching job.
-- Existing jobs are stored to prevent repeat alerts.
 - Job descriptions are treated as untrusted data; the app does not execute them.
-- Respect source API terms, rate limits, robots/access restrictions, and attribution requirements.
-- Remotive's public API is deliberately not polled every 30 minutes: the app fetches it at most once every 20 hours, per its published usage guidance, and requires source attribution when redistributing its data.
+- Respect source API terms, rate limits, robots/access restrictions, and attribution requirements. Remotive is fetched at most once per 20 hours per its published guidance.
 - Never put API keys or Telegram tokens in source files or GitHub.
 
 ## 5. GitHub
@@ -122,7 +130,9 @@ git commit -m "Initial NCR Job Radar"
 
 ## Troubleshooting
 
-- **No jobs found:** Configure more Greenhouse/Lever boards in `config/companies.json`. Fresher-filtering is strict — most senior or 2+ year roles are intentionally excluded, and NCR/remote matches may be rare on the free sources.
+- **No jobs found:** Add verified Greenhouse/Lever board tokens to `config/companies.json`. Fresher-filtering is strict — most senior or 2+ year roles are intentionally excluded. Rejections are tallied per reason in `data/daily_stats.json`.
+- **A source failing:** Other sources continue unaffected; the failure is logged (`[WARN]`) and appears in the daily summary under "Source failures" and in `data/source_stats.json`.
+- **GitHub Actions DB issues:** check the "Persist database to data branch" step — it pushes `data/` to the `job-radar-data` branch. If pushes are rejected, another run may have raced (the concurrency group should prevent this).
 - **No Telegram message:** Check bot token/chat ID, press Start in the bot chat, then run `python -m jobradar.cli test-telegram`.
 - **No duplicates / old jobs:** The first scan records current matches and alerts for newly discovered jobs. You can clear `data/jobs.db` if you intentionally want to re-alert everything.
 - **429 / API errors:** Wait and retry; do not increase polling frequency.

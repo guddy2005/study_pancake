@@ -17,7 +17,7 @@ _YEAR_PATTERNS = [
 ]
 
 _FRESHER_TERMS = [
-    "fresher", "freshers", "entry level", "entry-level", "entry level",
+    "fresher", "freshers", "entry level", "entry-level",
     "graduate trainee", "trainee", "new grad", "recent graduate",
     "0-1 year", "0-1 yr", "0 to 1 year", "0–1 year", "1 year",
     "junior", "associate", "beginner", "internship", "intern",
@@ -69,10 +69,12 @@ def experience_label(job):
     years = _required_years(f"{job.title}\n{job.description[:2500]}")
     if years > 0:
         return f"Up to {years:g} Yrs" if years < 1 else f"{years:g} Yrs"
-    return "Not specified"
+    # UNKNOWN: experience not stated anywhere — never auto-label as fresher.
+    return "Unknown / not specified"
 
 
-def matches(job):
+def reject_reason(job):
+    """Return None if the job matches, else a short reason string for stats."""
     prefs = PREFERENCES
     title = normalize(job.title)
     combined = normalize(f"{job.title} {job.description[:2500]}")
@@ -81,7 +83,7 @@ def matches(job):
     excludes = [normalize(x) for x in prefs.get("exclude_keywords", [])]
 
     if any(term and term in title for term in excludes):
-        return False
+        return "excluded_keyword"
 
     role_match = any(role in title for role in roles)
     if not role_match:
@@ -89,12 +91,12 @@ def matches(job):
         dev_title = any(x in title for x in ["developer", "engineer", "programmer", "software"])
         role_match = dev_title and any(x in combined for x in ["react", "mern", "javascript", "python", "full stack", "frontend"])
     if not role_match:
-        return False
+        return "role"
 
     # Experience gate: reject jobs requiring more than the configured maximum (default 1 year).
     max_years = float(prefs.get("max_experience_years", 1))
     if _required_years(f"{job.title}\n{job.description[:2500]}") > max_years:
-        return False
+        return "experience"
 
     location = normalize(job.location)
     location_match = any(loc in location for loc in locations if loc)
@@ -102,5 +104,9 @@ def matches(job):
         job.remote or "remote" in location
     ) and _remote_india_friendly(location)
     if not (location_match or remote_match):
-        return False
-    return True
+        return "location"
+    return None
+
+
+def matches(job):
+    return reject_reason(job) is None

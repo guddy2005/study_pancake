@@ -1,5 +1,5 @@
 from types import SimpleNamespace
-from jobradar.matching import matches, experience_label
+from jobradar.matching import matches, reject_reason, experience_label
 
 def make_job(title, description="", location="Noida", remote=False):
     return SimpleNamespace(title=title, description=description,
@@ -11,21 +11,33 @@ def test_ncr_react_job_matches():
 
 def test_unrelated_location_does_not_match():
     job = make_job("Python Developer", "Python", location="Bengaluru")
+    # Bengaluru is now an allowed location — use a truly unrelated one.
+    job.location = "Lusaka"
     assert not matches(job)
+
+def test_bengaluru_location_matches():
+    job = make_job("Backend Developer", "Python services", location="Bengaluru")
+    assert matches(job)
+
+def test_hyderabad_and_pune_match():
+    assert matches(make_job("UI Developer", "Frontend", location="Hyderabad"))
+    assert matches(make_job("Application Developer", "Java", location="Pune"))
 
 def test_senior_excluded():
     job = make_job("Senior React Developer", "React", location="Gurugram")
     assert not matches(job)
+    assert reject_reason(job) == "excluded_keyword"
 
 def test_two_plus_years_excluded():
     job = make_job("Software Engineer", "We require 2+ years of experience",
                    location="Noida")
     assert not matches(job)
+    assert reject_reason(job) == "experience"
 
 def test_minimum_three_years_excluded():
     job = make_job("Python Developer", "Minimum 3 years of experience required",
                    location="Delhi")
-    assert not matches(job)
+    assert reject_reason(job) == "experience"
 
 def test_preferred_experience_not_excluded():
     job = make_job("Junior Software Developer",
@@ -44,6 +56,11 @@ def test_entry_level_label():
     assert matches(job)
     assert "Entry" in experience_label(job) or "Fresher" in experience_label(job)
 
+def test_unknown_experience_is_not_labeled_fresher():
+    job = make_job("Software Engineer", "Build things", location="Noida")
+    assert "Unknown" in experience_label(job)
+    assert "Fresher" not in experience_label(job)
+
 def test_remote_india_matches():
     job = make_job("MERN Stack Developer", "Remote role",
                    location="Remote - India", remote=True)
@@ -53,6 +70,7 @@ def test_remote_usa_rejected():
     job = make_job("Software Engineer", "Great role",
                    location="Remote - USA", remote=True)
     assert not matches(job)
+    assert reject_reason(job) == "location"
 
 def test_remote_canada_rejected():
     job = make_job("Backend Engineer", "Python",
@@ -67,3 +85,7 @@ def test_generic_remote_matches():
 def test_manager_excluded():
     job = make_job("Engineering Manager", "Manage a team", location="Noida")
     assert not matches(job)
+
+def test_role_reject_reason():
+    job = make_job("Accountant", "Manage books", location="Noida")
+    assert reject_reason(job) == "role"
