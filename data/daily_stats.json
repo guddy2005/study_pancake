@@ -67,29 +67,29 @@
       ]
     },
     "2026-12-22": {
-      "fetched": 4527,
-      "matched": 7,
-      "new": 1,
+      "fetched": 9051,
+      "matched": 14,
+      "new": 2,
       "invalid_urls": 0,
-      "duplicates": 6,
+      "duplicates": 12,
       "rejected": {
-        "role": 1689,
-        "excluded_keyword": 2581,
-        "location": 193,
-        "experience": 57
+        "role": 3381,
+        "excluded_keyword": 5155,
+        "location": 385,
+        "experience": 116
       },
       "by_source": {
-        "greenhouse": 3679,
-        "lever": 321,
-        "arbeitnow": 300,
-        "himalayas": 100,
-        "jobicy": 28,
-        "remoteok": 99
+        "greenhouse": 7356,
+        "lever": 640,
+        "arbeitnow": 600,
+        "himalayas": 200,
+        "jobicy": 57,
+        "remoteok": 198
       },
       "by_location": {
-        "Bangalore": 2,
-        "Bengaluru": 3,
-        "Remote": 2
+        "Bangalore": 4,
+        "Bengaluru": 6,
+        "Remote": 4
       },
       "source_errors": {},
       "new_jobs": [
@@ -98,6 +98,12 @@
           "company": "Oakode",
           "location": "Remote",
           "url": "https://himalayas.app/companies/oakode/jobs/robotics-and-software-engineering-intern-remote-position-fortune-100-brand?utm_source=api"
+        },
+        {
+          "title": "Field Engineer",
+          "company": "AIM",
+          "location": "Remote",
+          "url": "https://www.arbeitnow.com/jobs/companies/aim/remote-field-engineer-386654"
         }
       ]
     }
