@@ -107,9 +107,38 @@
           "url": "https://www.arbeitnow.com/jobs/companies/aim/remote-field-engineer-386654"
         }
       ]
+    },
+    "2026-12-23": {
+      "fetched": 4471,
+      "matched": 6,
+      "new": 0,
+      "invalid_urls": 0,
+      "duplicates": 6,
+      "rejected": {
+        "role": 1682,
+        "excluded_keyword": 2541,
+        "location": 186,
+        "experience": 56
+      },
+      "by_source": {
+        "greenhouse": 3628,
+        "lever": 317,
+        "arbeitnow": 300,
+        "himalayas": 100,
+        "jobicy": 26,
+        "remoteok": 100
+      },
+      "by_location": {
+        "Bangalore": 2,
+        "Bengaluru": 3,
+        "Remote": 1
+      },
+      "source_errors": {},
+      "new_jobs": []
     }
   },
   "sent_summaries": [
-    "2026-12-21"
+    "2026-12-21",
+    "2026-12-22"
   ]
 }
