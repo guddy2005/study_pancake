@@ -7,13 +7,9 @@ A personal, open-source-style Python job alert tool that checks configured publi
 All API sources are free public job feeds — no paid credentials required.
 
 **Integrated APIs (verified working):**
-- **Greenhouse public job boards** — 23 company boards configured (Stripe, Airbnb, Figma, Duolingo, Coinbase, GitLab, Vercel, Reddit, DevRev, Groww, Slice, Porter, TCS, MongoDB, Elastic, Datadog, Canonical, PlanetScale, Algolia, Mozilla, Khan Academy, Turing, Remote.com).
-- **Lever public postings** — 7 company sites (Zeta, Cred, Paytm, Meesho, Porter, Neon, Toptal).
-- **Arbeitnow public job board API** — no auth.
-- **Himalayas public job API** — remote jobs with explicit eligible-country lists; cursor-paginated.
-- **Jobicy public remote-jobs API** — geo=india filter.
-- **RemoteOK public JSON API** — prefers direct `apply_url` links.
-- **Remotive public API** — polled at most once every 20 hours per its usage guidance.
+- **Greenhouse public job boards** — 30 company boards (Stripe, Airbnb, Figma, Duolingo, Coinbase, GitLab, Vercel, Reddit, DevRev, Groww, Slice, Porter, TCS, MongoDB, Elastic, Datadog, Canonical, PlanetScale, Algolia, Mozilla, Khan Academy, Turing, Remote.com, Galileo, Karat, Labelbox, Observe.AI, Scale AI, Sonic, StackBlitz).
+- **Lever public postings** — 8 company sites (Zeta, Cred, Paytm, Meesho, Porter, Neon, Toptal, Eternal).
+- **Remote job APIs/feeds:** Arbeitnow, Himalayas (cursor-paginated, explicit country restrictions), Jobicy (geo=india), RemoteOK (direct `apply_url`), Working Nomads, We Work Remotely RSS (links go straight to employer apply pages), Remotive (throttled to once/20h per its usage guidance).
 
 **Search links only (no permitted free API — not scraped):**
 LinkedIn, Naukri, Indeed, Wellfound, Cutshort, Instahyre, Internshala, Foundit, Shine, Freshersworld — use `python -m jobradar.cli search-links` to open targeted searches in your browser.
