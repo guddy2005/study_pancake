@@ -220,6 +220,55 @@ def remoteok_jobs():
         )
 
 
+def workingnomads_jobs():
+    """Working Nomads public jobs API (remote-only board)."""
+    url = "https://www.workingnomads.com/api/exposed_jobs/"
+    response = SESSION.get(url, timeout=TIMEOUT)
+    response.raise_for_status()
+    for item in response.json():
+        yield Job(
+            source="workingnomads",
+            source_id=str(item.get("url", "")),
+            title=item.get("title", ""),
+            company=item.get("company_name", "Unknown"),
+            location=item.get("location") or "Remote",
+            url=item.get("url", ""),
+            description=clean_text(item.get("description", "")),
+            posted_at=item.get("pub_date"),
+            remote=True
+        )
+
+
+def wwr_rss_jobs():
+    """We Work Remotely public RSS feed (remote programming jobs).
+    Item links point directly at the employer's application page."""
+    import xml.etree.ElementTree as ET
+    url = "https://weworkremotely.com/categories/remote-programming-jobs.rss"
+    response = SESSION.get(url, timeout=TIMEOUT)
+    response.raise_for_status()
+    root = ET.fromstring(response.content)
+    for item in root.iter("item"):
+        def tag(name):
+            el = item.find(name)
+            return (el.text or "").strip() if el is not None else ""
+        title = tag("title")
+        company = tag("{http://purl.org/dc/elements/1.1/}creator") or title.split(":", 1)[0]
+        link = tag("link")
+        if not link:
+            continue
+        yield Job(
+            source="wwr",
+            source_id=tag("guid") or link,
+            title=title.split(":", 1)[-1].strip() if ":" in title else title,
+            company=company,
+            location="Remote",
+            url=link,
+            description=clean_text(tag("description")),
+            posted_at=tag("pubDate"),
+            remote=True
+        )
+
+
 def remotive_jobs():
     url = "https://remotive.com/api/remote-jobs"
     response = SESSION.get(url, params={"category": "software-dev", "limit": 200}, timeout=TIMEOUT)
@@ -284,6 +333,8 @@ def fetch_all():
     yield from _iter_source("himalayas", himalayas_jobs)
     yield from _iter_source("jobicy", jobicy_jobs)
     yield from _iter_source("remoteok", remoteok_jobs)
+    yield from _iter_source("workingnomads", workingnomads_jobs)
+    yield from _iter_source("wwr", wwr_rss_jobs)
 
     if _remotive_due():
         count = 0

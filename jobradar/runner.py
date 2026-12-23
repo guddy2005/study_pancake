@@ -1,7 +1,7 @@
 from .providers import fetch_all, SOURCE_STATS, is_valid_url
-from .matching import reject_reason, experience_label
+from .matching import reject_reason, category, experience_label
 from .storage import exists, save
-from .notify import send_telegram, format_job
+from .notify import send_telegram, format_job, work_mode
 from . import stats as job_stats
 
 
@@ -15,6 +15,8 @@ def scan_once(notify=True):
     rejected = {}
     by_source = {}
     by_location = {}
+    by_category = {"ncr": 0, "remote": 0}
+    companies = set()
     new_jobs = []
 
     for job in fetch_all():
@@ -32,8 +34,12 @@ def scan_once(notify=True):
             rejected[reason] = rejected.get(reason, 0) + 1
             continue
         job.experience = experience_label(job)
+        job.category = category(job)
+        job.work_mode = work_mode(job)
         matched_count += 1
-        bucket = job_stats._location_bucket(job.location)
+        by_category[job.category or "other"] = by_category.get(job.category or "other", 0) + 1
+        companies.add(job.company)
+        bucket = job_stats._location_bucket(job.location, job.category)
         by_location[bucket] = by_location.get(bucket, 0) + 1
         if exists(job):
             duplicates += 1
@@ -62,6 +68,8 @@ def scan_once(notify=True):
         "rejected": rejected,
         "by_source": by_source,
         "by_location": by_location,
+        "by_category": by_category,
+        "companies": sorted(companies),
         "new_jobs": new_jobs,
     }
     job_stats.record_scan(summary)

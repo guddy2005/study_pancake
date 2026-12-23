@@ -22,14 +22,11 @@ def _save_json(path, data):
     path.write_text(json.dumps(data, indent=2), encoding="utf-8")
 
 
-def _location_bucket(location):
-    loc = (location or "").lower()
-    if "remote" in loc or not loc:
-        return "Remote"
-    for city in ("gurugram", "gurgaon", "noida", "delhi", "faridabad",
-                 "ghaziabad", "bengaluru", "bangalore", "hyderabad", "pune"):
-        if city in loc:
-            return city.title()
+def _location_bucket(location, category=None):
+    if category == "ncr":
+        return "NCR Local"
+    if category == "remote":
+        return "Remote India"
     return "Other"
 
 
@@ -53,7 +50,7 @@ def record_scan(summary):
     day = daily.setdefault("days", {}).setdefault(today, {
         "fetched": 0, "matched": 0, "new": 0, "invalid_urls": 0,
         "duplicates": 0, "rejected": {}, "by_source": {}, "by_location": {},
-        "source_errors": {},
+        "by_category": {}, "companies": [], "source_errors": {},
     })
     day["fetched"] += summary.get("fetched", 0)
     day["matched"] += summary.get("matched", 0)
@@ -66,6 +63,11 @@ def record_scan(summary):
         day["by_source"][k] = day["by_source"].get(k, 0) + v
     for k, v in summary.get("by_location", {}).items():
         day["by_location"][k] = day["by_location"].get(k, 0) + v
+    for k, v in summary.get("by_category", {}).items():
+        day["by_category"][k] = day["by_category"].get(k, 0) + v
+    companies = set(day.get("companies", []))
+    companies.update(summary.get("companies", []))
+    day["companies"] = sorted(companies)
     new_jobs = day.setdefault("new_jobs", [])
     for job in summary.get("new_jobs", [])[:15]:
         new_jobs.append(job)
@@ -112,6 +114,9 @@ def format_daily_summary(day):
         f"• Jobs discovered: {d.get('fetched', 0)}",
         f"• New matches sent: {d.get('new', 0)}",
         f"• Matched (incl. known): {d.get('matched', 0)}",
+        f"• NCR local: {d.get('by_category', {}).get('ncr', 0)} | "
+        f"Remote India: {d.get('by_category', {}).get('remote', 0)}",
+        f"• Companies covered: {len(d.get('companies', []))}",
         f"• Duplicates skipped: {d.get('duplicates', 0)}",
         f"• Invalid URLs skipped: {d.get('invalid_urls', 0)}",
         "",

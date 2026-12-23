@@ -13,6 +13,8 @@ class Job:
     posted_at: Optional[str] = None
     remote: bool = False
     experience: str = "Not specified"
+    category: str = ""   # "ncr" | "remote" — set by the runner after matching
+    work_mode: str = ""  # "On-site" | "Hybrid" | "Remote"
 
     @property
     def key(self):

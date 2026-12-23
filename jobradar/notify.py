@@ -22,6 +22,17 @@ def send_telegram(text):
     return True
 
 
+def work_mode(job):
+    """Infer On-site / Hybrid / Remote from flags and location text."""
+    loc = (job.location or "").lower()
+    desc = (getattr(job, "description", "") or "")[:2000].lower()
+    if "hybrid" in loc or "hybrid" in desc:
+        return "Hybrid"
+    if job.remote or "remote" in loc:
+        return "Remote"
+    return "On-site"
+
+
 def _age_flag(posted_at):
     """Flag postings older than 14 days so stale jobs are clearly identified."""
     if not posted_at:
@@ -39,12 +50,20 @@ def _age_flag(posted_at):
 def format_job(job):
     location = job.location or "Location not specified"
     experience = getattr(job, "experience", "") or "Unknown / not specified"
+    mode = getattr(job, "work_mode", "") or work_mode(job)
     posted = job.posted_at or "Not available"
+    if getattr(job, "category", "") == "ncr":
+        header = "📍 NCR LOCAL JOB"
+    elif getattr(job, "category", "") == "remote":
+        header = "🌐 REMOTE INDIA JOB"
+    else:
+        header = "🆕 NCR JOB MATCH"
     return (
-        "🆕 NCR JOB MATCH\n\n"
+        f"{header}\n\n"
         f"💼 {job.title}\n"
         f"🏢 {job.company}\n"
         f"📍 {location}\n"
+        f"🏠 Mode: {mode}\n"
         f"💼 Experience: {experience}\n"
         f"🗓 Posted: {posted}{_age_flag(job.posted_at)}\n"
         f"🔎 Source: {job.source}\n"

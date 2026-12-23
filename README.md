@@ -71,11 +71,14 @@ Greenhouse API: `https://boards-api.greenhouse.io/v1/boards/{board_token}/jobs`
 Lever API: `https://api.lever.co/v0/postings/{site}?mode=json`
 
 ### Preferred roles, locations, and experience
-Edit `config/preferences.json`. Defaults target **fresher / 0–1 year** roles only:
-- Locations: NCR cities (Gurugram, Noida, Greater Noida, Delhi, Faridabad, Ghaziabad) plus Bengaluru, Hyderabad, Pune, and India-friendly remote roles when `include_remote` is true. Remote roles restricted to the USA/Canada/Europe/etc. are rejected.
-- Roles: Software Developer/Engineer, Frontend, React(.js), JavaScript, MERN, Full Stack, Web, Python, AI Application Developer, Backend, Application, UI Developer, Junior, Associate, Graduate Trainee.
-- `max_experience_years` (default `1`): jobs whose description demands more than this are excluded, as are Senior/Lead/Principal/Manager/Staff/Mid-level titles via `exclude_keywords`. Jobs with no stated experience are labeled **Unknown / not specified** — never auto-labeled as fresher.
-- Jobs older than 14 days are still alerted but flagged with their age in the notification.
+Edit `config/preferences.json`. Defaults target **fresher / 0–1 year NCR developer roles**:
+
+- **Locations (NCR only):** Gurugram/Gurgaon, Noida, Greater Noida, Delhi/New Delhi, Faridabad, Ghaziabad. Bengaluru, Hyderabad, Pune, Mumbai etc. are NOT NCR and are rejected. Remote roles are a **separate category** — only India-friendly ones (India/Worldwide/APAC/generic Remote); roles restricted to the USA, Canada, Europe, or any other country are rejected.
+- **Roles:** Software Developer/Engineer, Frontend, React(.js/Native), JavaScript, Node, MERN, Full Stack, Web, Python, Java, Android, iOS, PHP, .NET, Mean, AI/ML Application Developer, Backend, Application, UI Developer, Junior, Associate, Graduate Trainee.
+- **Strict role gating:** a bare "engineer" never qualifies — titles must contain a software qualifier (software/backend/frontend/mobile/data/devops/etc.) or a configured role, and non-software disciplines (Field, Sales, Hardware, Network, Civil, Mechanical, Electrical, Robotics, Telecom, Support, Customer, BPO, Test/QA, Solutions, Validator…) are always rejected. Ambiguous "Engineer" titles must show real development responsibilities in the description.
+- **Seniority:** Senior/Staff/Principal/Lead/Manager/Director/Mid-level titles and Roman-numeral levels (Engineer II/III/IV…) are excluded.
+- **Experience:** `max_experience_years` (default `1`) rejects explicit 2+ year requirements; "preferred"-only mentions don't count. Internships and trainee roles are included. Jobs with no stated experience are labeled **Unknown / not specified**.
+- Jobs older than 14 days are flagged with their age in the notification.
 
 ## 3. Run
 

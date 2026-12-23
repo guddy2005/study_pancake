@@ -22,7 +22,14 @@
     "mozilla",
     "khanacademy",
     "turing",
-    "remote"
+    "remote",
+    "galileo",
+    "karat",
+    "labelbox",
+    "observeai",
+    "scaleai",
+    "sonic",
+    "stackblitz"
   ],
   "lever": [
     "zeta",
@@ -31,6 +38,7 @@
     "meesho",
     "porter",
     "neon",
-    "toptal"
+    "toptal",
+    "eternal"
   ]
 }
