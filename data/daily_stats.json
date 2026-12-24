@@ -137,43 +137,46 @@
       "new_jobs": []
     },
     "2026-12-24": {
-      "fetched": 4725,
-      "matched": 9,
-      "new": 1,
+      "fetched": 9439,
+      "matched": 19,
+      "new": 4,
       "invalid_urls": 0,
-      "duplicates": 8,
+      "duplicates": 15,
       "rejected": {
-        "role": 1612,
-        "excluded_keyword": 2739,
-        "location": 287,
-        "experience": 78
+        "role": 3222,
+        "excluded_keyword": 5461,
+        "location": 582,
+        "experience": 155
       },
       "by_source": {
-        "greenhouse": 3821,
-        "lever": 316,
-        "arbeitnow": 300,
-        "himalayas": 100,
-        "jobicy": 26,
-        "remoteok": 100,
-        "workingnomads": 37,
-        "wwr": 25
+        "greenhouse": 7642,
+        "lever": 633,
+        "arbeitnow": 600,
+        "himalayas": 200,
+        "jobicy": 40,
+        "remoteok": 200,
+        "workingnomads": 74,
+        "wwr": 50
       },
       "by_location": {
-        "Remote India": 8,
-        "NCR Local": 1
+        "Remote India": 17,
+        "NCR Local": 2
       },
       "by_category": {
-        "ncr": 1,
-        "remote": 8
+        "ncr": 2,
+        "remote": 17
       },
       "companies": [
         "BeyondTrust",
         "Cambridge Information Group Inc",
+        "Eurofins",
+        "Mercor",
         "Natuvion GmbH",
         "Ritual",
         "Stripe",
         "Twilio",
         "coinbase",
+        "micro1",
         "mongodb",
         "stripe"
       ],
@@ -184,6 +187,24 @@
           "company": "Natuvion GmbH",
           "location": "Remote job",
           "url": "https://www.arbeitnow.com/jobs/companies/natuvion-gmbh/remote-ai-engineer-berlin-184216"
+        },
+        {
+          "title": "Infrastructure IT Database Engineer",
+          "company": "Eurofins",
+          "location": "India",
+          "url": "https://himalayas.app/companies/eurofins/jobs/infrastructure-it-database-engineer?utm_source=api"
+        },
+        {
+          "title": "Rust Architect / Backend Developer",
+          "company": "micro1",
+          "location": "Remote",
+          "url": "https://himalayas.app/companies/micro1/jobs/rust-architect-backend-developer?utm_source=api"
+        },
+        {
+          "title": "Android Developer - macOS Specialist",
+          "company": "Mercor",
+          "location": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, C\u00f4te d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
+          "url": "https://himalayas.app/companies/mercor/jobs/android-developer-macos-specialist-4551858102?utm_source=api"
         }
       ]
     }
