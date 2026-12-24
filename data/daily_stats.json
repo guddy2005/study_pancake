@@ -137,34 +137,35 @@
       "new_jobs": []
     },
     "2026-12-24": {
-      "fetched": 14105,
-      "matched": 25,
+      "fetched": 18828,
+      "matched": 29,
       "new": 4,
       "invalid_urls": 0,
-      "duplicates": 21,
+      "duplicates": 25,
       "rejected": {
-        "role": 4834,
-        "excluded_keyword": 8136,
-        "location": 877,
-        "experience": 233
+        "role": 6456,
+        "excluded_keyword": 10851,
+        "location": 1179,
+        "experience": 313
       },
       "by_source": {
-        "greenhouse": 11458,
-        "lever": 906,
-        "arbeitnow": 900,
-        "himalayas": 300,
-        "jobicy": 55,
-        "remoteok": 300,
-        "workingnomads": 111,
-        "wwr": 75
+        "greenhouse": 15271,
+        "lever": 1226,
+        "arbeitnow": 1200,
+        "himalayas": 400,
+        "jobicy": 71,
+        "remoteok": 400,
+        "workingnomads": 148,
+        "wwr": 100,
+        "remotive": 12
       },
       "by_location": {
-        "Remote India": 22,
-        "NCR Local": 3
+        "Remote India": 25,
+        "NCR Local": 4
       },
       "by_category": {
-        "ncr": 3,
-        "remote": 22
+        "ncr": 4,
+        "remote": 25
       },
       "companies": [
         "BeyondTrust",
