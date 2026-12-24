@@ -137,34 +137,34 @@
       "new_jobs": []
     },
     "2026-12-24": {
-      "fetched": 9439,
-      "matched": 19,
+      "fetched": 14105,
+      "matched": 25,
       "new": 4,
       "invalid_urls": 0,
-      "duplicates": 15,
+      "duplicates": 21,
       "rejected": {
-        "role": 3222,
-        "excluded_keyword": 5461,
-        "location": 582,
-        "experience": 155
+        "role": 4834,
+        "excluded_keyword": 8136,
+        "location": 877,
+        "experience": 233
       },
       "by_source": {
-        "greenhouse": 7642,
-        "lever": 633,
-        "arbeitnow": 600,
-        "himalayas": 200,
-        "jobicy": 40,
-        "remoteok": 200,
-        "workingnomads": 74,
-        "wwr": 50
+        "greenhouse": 11458,
+        "lever": 906,
+        "arbeitnow": 900,
+        "himalayas": 300,
+        "jobicy": 55,
+        "remoteok": 300,
+        "workingnomads": 111,
+        "wwr": 75
       },
       "by_location": {
-        "Remote India": 17,
-        "NCR Local": 2
+        "Remote India": 22,
+        "NCR Local": 3
       },
       "by_category": {
-        "ncr": 2,
-        "remote": 17
+        "ncr": 3,
+        "remote": 22
       },
       "companies": [
         "BeyondTrust",
@@ -180,7 +180,9 @@
         "mongodb",
         "stripe"
       ],
-      "source_errors": {},
+      "source_errors": {
+        "lever": "502 Server Error: Bad Gateway for url: https://api.lever.co/v0/postings/cred?mode=json"
+      },
       "new_jobs": [
         {
           "title": "AI Engineer (m/w/d)",
