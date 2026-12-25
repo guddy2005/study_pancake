@@ -1,48 +1,48 @@
 {
   "greenhouse": {
-    "total_fetched": 59971,
+    "total_fetched": 63781,
     "total_errors": 0,
-    "last_success": "2026-12-25T15:38:59.053242+00:00"
+    "last_success": "2026-12-25T21:13:57.819359+00:00"
   },
   "lever": {
-    "total_fetched": 5063,
+    "total_fetched": 5383,
     "total_errors": 2,
-    "last_success": "2026-12-25T15:39:02.058767+00:00",
+    "last_success": "2026-12-25T21:13:59.603155+00:00",
     "last_error": "502 Server Error: Bad Gateway for url: https://api.lever.co/v0/postings/cred?mode=json"
   },
   "arbeitnow": {
-    "total_fetched": 4800,
+    "total_fetched": 5100,
     "total_errors": 0,
-    "last_success": "2026-12-25T15:39:02.301718+00:00"
+    "last_success": "2026-12-25T21:13:59.878182+00:00"
   },
   "himalayas": {
-    "total_fetched": 1600,
+    "total_fetched": 1700,
     "total_errors": 0,
-    "last_success": "2026-12-25T15:39:02.490296+00:00"
+    "last_success": "2026-12-25T21:14:00.101592+00:00"
   },
   "jobicy": {
-    "total_fetched": 370,
+    "total_fetched": 387,
     "total_errors": 0,
-    "last_success": "2026-12-25T15:39:02.716965+00:00"
+    "last_success": "2026-12-25T21:14:00.283419+00:00"
   },
   "remoteok": {
-    "total_fetched": 1595,
+    "total_fetched": 1695,
     "total_errors": 0,
-    "last_success": "2026-12-25T15:39:03.186515+00:00"
+    "last_success": "2026-12-25T21:14:00.702637+00:00"
   },
   "remotive": {
-    "total_fetched": 50,
+    "total_fetched": 62,
     "total_errors": 0,
-    "last_success": "2026-12-25T15:39:03.433421+00:00"
+    "last_success": "2026-12-25T21:14:01.491271+00:00"
   },
   "workingnomads": {
-    "total_fetched": 332,
+    "total_fetched": 368,
     "total_errors": 0,
-    "last_success": "2026-12-25T15:39:03.342644+00:00"
+    "last_success": "2026-12-25T21:14:00.846495+00:00"
   },
   "wwr": {
-    "total_fetched": 225,
+    "total_fetched": 250,
     "total_errors": 0,
-    "last_success": "2026-12-25T15:39:03.433272+00:00"
+    "last_success": "2026-12-25T21:14:01.441069+00:00"
   }
 }

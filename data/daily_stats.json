@@ -212,39 +212,41 @@
       ]
     },
     "2026-12-25": {
-      "fetched": 14128,
-      "matched": 15,
-      "new": 5,
+      "fetched": 18848,
+      "matched": 19,
+      "new": 6,
       "invalid_urls": 0,
-      "duplicates": 10,
+      "duplicates": 13,
       "rejected": {
-        "role": 4852,
-        "excluded_keyword": 8161,
-        "location": 863,
-        "experience": 237
+        "role": 6491,
+        "excluded_keyword": 10870,
+        "location": 1153,
+        "experience": 315
       },
       "by_source": {
-        "greenhouse": 11433,
-        "lever": 960,
-        "arbeitnow": 900,
-        "himalayas": 300,
-        "jobicy": 50,
-        "remoteok": 300,
-        "workingnomads": 110,
-        "wwr": 75
+        "greenhouse": 15243,
+        "lever": 1280,
+        "arbeitnow": 1200,
+        "himalayas": 400,
+        "jobicy": 67,
+        "remoteok": 400,
+        "workingnomads": 146,
+        "wwr": 100,
+        "remotive": 12
       },
       "by_location": {
-        "Remote India": 12,
-        "NCR Local": 3
+        "Remote India": 15,
+        "NCR Local": 4
       },
       "by_category": {
-        "ncr": 3,
-        "remote": 12
+        "ncr": 4,
+        "remote": 15
       },
       "companies": [
         "BeyondTrust",
         "G2i Inc.",
         "Momentum Financial Services Group",
+        "Oscilar",
         "Steer Health",
         "coinbase",
         "mongodb",
@@ -281,6 +283,12 @@
           "company": "Momentum Financial Services Group",
           "location": "India",
           "url": "https://himalayas.app/companies/momentum-financial-services-group/jobs/site-reliability-engineer?utm_source=api"
+        },
+        {
+          "title": "VP of Engineering",
+          "company": "Oscilar",
+          "location": "Remote",
+          "url": "https://weworkremotely.com/remote-jobs/oscilar-vp-of-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs"
         }
       ]
     }
