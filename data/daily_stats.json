@@ -210,11 +210,78 @@
           "url": "https://himalayas.app/companies/mercor/jobs/android-developer-macos-specialist-4551858102?utm_source=api"
         }
       ]
+    },
+    "2026-12-25": {
+      "fetched": 4713,
+      "matched": 8,
+      "new": 4,
+      "invalid_urls": 0,
+      "duplicates": 4,
+      "rejected": {
+        "role": 1625,
+        "excluded_keyword": 2707,
+        "location": 295,
+        "experience": 78
+      },
+      "by_source": {
+        "greenhouse": 3813,
+        "lever": 320,
+        "arbeitnow": 300,
+        "himalayas": 100,
+        "jobicy": 18,
+        "remoteok": 100,
+        "workingnomads": 37,
+        "wwr": 25
+      },
+      "by_location": {
+        "Remote India": 7,
+        "NCR Local": 1
+      },
+      "by_category": {
+        "ncr": 1,
+        "remote": 7
+      },
+      "companies": [
+        "BeyondTrust",
+        "G2i Inc.",
+        "Steer Health",
+        "coinbase",
+        "mongodb",
+        "stripe"
+      ],
+      "source_errors": {},
+      "new_jobs": [
+        {
+          "title": "Software Engineer, Weather and Climate (AI Task Creation)",
+          "company": "G2i Inc.",
+          "location": "Remote",
+          "url": "https://himalayas.app/companies/g2i-inc/jobs/software-engineer-weather-and-climate-ai-task-creation?utm_source=api"
+        },
+        {
+          "title": "Software Engineer, Graphics, Media and Signal Processing (AI Task Creation)",
+          "company": "G2i Inc.",
+          "location": "Remote",
+          "url": "https://himalayas.app/companies/g2i-inc/jobs/software-engineer-graphics-media-and-signal-processing-ai-task-creation?utm_source=api"
+        },
+        {
+          "title": "Software Engineer, Chemistry and Materials Science (AI Task Creation)",
+          "company": "G2i Inc.",
+          "location": "Remote",
+          "url": "https://himalayas.app/companies/g2i-inc/jobs/software-engineer-chemistry-and-materials-science-ai-task-creation?utm_source=api"
+        },
+        {
+          "title": "Automation Engineer - RPA",
+          "company": "Steer Health",
+          "location": "India",
+          "url": "https://himalayas.app/companies/steer-health/jobs/automation-engineer-rpa?utm_source=api"
+        }
+      ]
     }
   },
   "sent_summaries": [
     "2026-12-21",
     "2026-12-22",
-    "2026-12-23"
+    "2026-12-23",
+    "2026-12-24"
   ]
 }
