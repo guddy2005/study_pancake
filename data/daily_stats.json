@@ -212,38 +212,39 @@
       ]
     },
     "2026-12-25": {
-      "fetched": 4713,
-      "matched": 8,
-      "new": 4,
+      "fetched": 9421,
+      "matched": 12,
+      "new": 5,
       "invalid_urls": 0,
-      "duplicates": 4,
+      "duplicates": 7,
       "rejected": {
-        "role": 1625,
-        "excluded_keyword": 2707,
-        "location": 295,
-        "experience": 78
+        "role": 3241,
+        "excluded_keyword": 5432,
+        "location": 577,
+        "experience": 159
       },
       "by_source": {
-        "greenhouse": 3813,
-        "lever": 320,
-        "arbeitnow": 300,
-        "himalayas": 100,
-        "jobicy": 18,
-        "remoteok": 100,
-        "workingnomads": 37,
-        "wwr": 25
+        "greenhouse": 7623,
+        "lever": 640,
+        "arbeitnow": 600,
+        "himalayas": 200,
+        "jobicy": 34,
+        "remoteok": 200,
+        "workingnomads": 74,
+        "wwr": 50
       },
       "by_location": {
-        "Remote India": 7,
-        "NCR Local": 1
+        "Remote India": 10,
+        "NCR Local": 2
       },
       "by_category": {
-        "ncr": 1,
-        "remote": 7
+        "ncr": 2,
+        "remote": 10
       },
       "companies": [
         "BeyondTrust",
         "G2i Inc.",
+        "Momentum Financial Services Group",
         "Steer Health",
         "coinbase",
         "mongodb",
@@ -274,6 +275,12 @@
           "company": "Steer Health",
           "location": "India",
           "url": "https://himalayas.app/companies/steer-health/jobs/automation-engineer-rpa?utm_source=api"
+        },
+        {
+          "title": "Site Reliability Engineer",
+          "company": "Momentum Financial Services Group",
+          "location": "India",
+          "url": "https://himalayas.app/companies/momentum-financial-services-group/jobs/site-reliability-engineer?utm_source=api"
         }
       ]
     }
