@@ -293,34 +293,34 @@
       ]
     },
     "2026-12-26": {
-      "fetched": 9411,
-      "matched": 11,
+      "fetched": 14114,
+      "matched": 17,
       "new": 2,
       "invalid_urls": 0,
-      "duplicates": 9,
+      "duplicates": 15,
       "rejected": {
-        "role": 3337,
-        "excluded_keyword": 5341,
-        "location": 565,
-        "experience": 156
+        "role": 5010,
+        "excluded_keyword": 8008,
+        "location": 848,
+        "experience": 230
       },
       "by_source": {
-        "greenhouse": 7620,
-        "lever": 640,
-        "arbeitnow": 600,
-        "himalayas": 200,
-        "jobicy": 29,
-        "remoteok": 200,
-        "workingnomads": 72,
-        "wwr": 50
+        "greenhouse": 11430,
+        "lever": 960,
+        "arbeitnow": 900,
+        "himalayas": 300,
+        "jobicy": 41,
+        "remoteok": 300,
+        "workingnomads": 108,
+        "wwr": 75
       },
       "by_location": {
-        "Remote India": 9,
-        "NCR Local": 2
+        "Remote India": 14,
+        "NCR Local": 3
       },
       "by_category": {
-        "ncr": 2,
-        "remote": 9
+        "ncr": 3,
+        "remote": 14
       },
       "companies": [
         "Camunda",
