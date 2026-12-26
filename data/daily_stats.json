@@ -293,36 +293,37 @@
       ]
     },
     "2026-12-26": {
-      "fetched": 4708,
-      "matched": 5,
-      "new": 1,
+      "fetched": 9411,
+      "matched": 11,
+      "new": 2,
       "invalid_urls": 0,
-      "duplicates": 4,
+      "duplicates": 9,
       "rejected": {
-        "role": 1650,
-        "excluded_keyword": 2689,
-        "location": 285,
-        "experience": 79
+        "role": 3337,
+        "excluded_keyword": 5341,
+        "location": 565,
+        "experience": 156
       },
       "by_source": {
-        "greenhouse": 3810,
-        "lever": 320,
-        "arbeitnow": 300,
-        "himalayas": 100,
-        "jobicy": 17,
-        "remoteok": 100,
-        "workingnomads": 36,
-        "wwr": 25
+        "greenhouse": 7620,
+        "lever": 640,
+        "arbeitnow": 600,
+        "himalayas": 200,
+        "jobicy": 29,
+        "remoteok": 200,
+        "workingnomads": 72,
+        "wwr": 50
       },
       "by_location": {
-        "Remote India": 4,
-        "NCR Local": 1
+        "Remote India": 9,
+        "NCR Local": 2
       },
       "by_category": {
-        "ncr": 1,
-        "remote": 4
+        "ncr": 2,
+        "remote": 9
       },
       "companies": [
+        "Camunda",
         "Oscilar",
         "Pennylane SAS",
         "coinbase",
@@ -336,6 +337,12 @@
           "company": "Pennylane SAS",
           "location": "Remote",
           "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/devops-engineer-w-m-remote-134332"
+        },
+        {
+          "title": "AI Process Forward Deployed Engineer",
+          "company": "Camunda",
+          "location": "Remote",
+          "url": "https://www.arbeitnow.com/jobs/companies/camunda/remote-ai-process-forward-deployed-engineer-62163"
         }
       ]
     }
