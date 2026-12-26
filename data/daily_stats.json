@@ -291,12 +291,60 @@
           "url": "https://weworkremotely.com/remote-jobs/oscilar-vp-of-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs"
         }
       ]
+    },
+    "2026-12-26": {
+      "fetched": 4708,
+      "matched": 5,
+      "new": 1,
+      "invalid_urls": 0,
+      "duplicates": 4,
+      "rejected": {
+        "role": 1650,
+        "excluded_keyword": 2689,
+        "location": 285,
+        "experience": 79
+      },
+      "by_source": {
+        "greenhouse": 3810,
+        "lever": 320,
+        "arbeitnow": 300,
+        "himalayas": 100,
+        "jobicy": 17,
+        "remoteok": 100,
+        "workingnomads": 36,
+        "wwr": 25
+      },
+      "by_location": {
+        "Remote India": 4,
+        "NCR Local": 1
+      },
+      "by_category": {
+        "ncr": 1,
+        "remote": 4
+      },
+      "companies": [
+        "Oscilar",
+        "Pennylane SAS",
+        "coinbase",
+        "mongodb",
+        "stripe"
+      ],
+      "source_errors": {},
+      "new_jobs": [
+        {
+          "title": "DevOps Engineer W/M (remote) \ud83c\uddea\ud83c\uddfa",
+          "company": "Pennylane SAS",
+          "location": "Remote",
+          "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/devops-engineer-w-m-remote-134332"
+        }
+      ]
     }
   },
   "sent_summaries": [
     "2026-12-21",
     "2026-12-22",
     "2026-12-23",
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-25"
   ]
 }
