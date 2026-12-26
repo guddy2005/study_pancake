@@ -1,48 +1,48 @@
 {
   "greenhouse": {
-    "total_fetched": 79021,
+    "total_fetched": 82831,
     "total_errors": 0,
-    "last_success": "2026-12-26T19:38:38.796039+00:00"
+    "last_success": "2026-12-26T23:30:13.758597+00:00"
   },
   "lever": {
-    "total_fetched": 6663,
+    "total_fetched": 6983,
     "total_errors": 2,
-    "last_success": "2026-12-26T19:38:40.560985+00:00",
+    "last_success": "2026-12-26T23:30:17.357128+00:00",
     "last_error": "502 Server Error: Bad Gateway for url: https://api.lever.co/v0/postings/cred?mode=json"
   },
   "arbeitnow": {
-    "total_fetched": 6300,
+    "total_fetched": 6600,
     "total_errors": 0,
-    "last_success": "2026-12-26T19:38:40.812408+00:00"
+    "last_success": "2026-12-26T23:30:18.335404+00:00"
   },
   "himalayas": {
-    "total_fetched": 2100,
+    "total_fetched": 2200,
     "total_errors": 0,
-    "last_success": "2026-12-26T19:38:41.018564+00:00"
+    "last_success": "2026-12-26T23:30:19.248038+00:00"
   },
   "jobicy": {
-    "total_fetched": 441,
+    "total_fetched": 454,
     "total_errors": 0,
-    "last_success": "2026-12-26T19:38:41.257693+00:00"
+    "last_success": "2026-12-26T23:30:19.532485+00:00"
   },
   "remoteok": {
-    "total_fetched": 2095,
+    "total_fetched": 2195,
     "total_errors": 0,
-    "last_success": "2026-12-26T19:38:41.746464+00:00"
+    "last_success": "2026-12-26T23:30:20.192355+00:00"
   },
   "remotive": {
     "total_fetched": 73,
     "total_errors": 0,
-    "last_success": "2026-12-26T19:38:42.098902+00:00"
+    "last_success": "2026-12-26T23:30:20.955728+00:00"
   },
   "workingnomads": {
-    "total_fetched": 512,
+    "total_fetched": 548,
     "total_errors": 0,
-    "last_success": "2026-12-26T19:38:41.893069+00:00"
+    "last_success": "2026-12-26T23:30:20.777184+00:00"
   },
   "wwr": {
-    "total_fetched": 350,
+    "total_fetched": 375,
     "total_errors": 0,
-    "last_success": "2026-12-26T19:38:42.014123+00:00"
+    "last_success": "2026-12-26T23:30:20.955594+00:00"
   }
 }

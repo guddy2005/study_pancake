@@ -293,40 +293,42 @@
       ]
     },
     "2026-12-26": {
-      "fetched": 18829,
-      "matched": 23,
-      "new": 2,
+      "fetched": 23533,
+      "matched": 31,
+      "new": 4,
       "invalid_urls": 0,
-      "duplicates": 21,
+      "duplicates": 27,
       "rejected": {
-        "role": 6694,
-        "excluded_keyword": 10682,
-        "location": 1124,
-        "experience": 305
+        "role": 8361,
+        "excluded_keyword": 13360,
+        "location": 1398,
+        "experience": 382
       },
       "by_source": {
-        "greenhouse": 15240,
-        "lever": 1280,
-        "arbeitnow": 1200,
-        "himalayas": 400,
-        "jobicy": 54,
-        "remoteok": 400,
-        "workingnomads": 144,
-        "wwr": 100,
+        "greenhouse": 19050,
+        "lever": 1600,
+        "arbeitnow": 1500,
+        "himalayas": 500,
+        "jobicy": 67,
+        "remoteok": 500,
+        "workingnomads": 180,
+        "wwr": 125,
         "remotive": 11
       },
       "by_location": {
-        "Remote India": 19,
-        "NCR Local": 4
+        "Remote India": 26,
+        "NCR Local": 5
       },
       "by_category": {
-        "ncr": 4,
-        "remote": 19
+        "ncr": 5,
+        "remote": 26
       },
       "companies": [
         "Camunda",
+        "Circuithub",
         "Oscilar",
         "Pennylane SAS",
+        "Quikchex",
         "coinbase",
         "mongodb",
         "stripe"
@@ -344,6 +346,18 @@
           "company": "Camunda",
           "location": "Remote",
           "url": "https://www.arbeitnow.com/jobs/companies/camunda/remote-ai-process-forward-deployed-engineer-62163"
+        },
+        {
+          "title": "Software Engineer, Operations Research",
+          "company": "Circuithub",
+          "location": "Remote",
+          "url": "https://www.arbeitnow.com/jobs/companies/circuithub/remote-software-engineer-operations-research-212898"
+        },
+        {
+          "title": "Ruby on Rails Engineer",
+          "company": "Quikchex",
+          "location": "India",
+          "url": "https://himalayas.app/companies/quikchex/jobs/ruby-on-rails-engineer?utm_source=api"
         }
       ]
     }
