@@ -362,43 +362,47 @@
       ]
     },
     "2026-12-27": {
-      "fetched": 9412,
-      "matched": 17,
-      "new": 2,
+      "fetched": 14130,
+      "matched": 25,
+      "new": 5,
       "invalid_urls": 0,
-      "duplicates": 15,
+      "duplicates": 20,
       "rejected": {
-        "role": 3311,
-        "excluded_keyword": 5375,
-        "location": 558,
-        "experience": 151
+        "role": 4950,
+        "excluded_keyword": 8092,
+        "location": 835,
+        "experience": 228
       },
       "by_source": {
-        "greenhouse": 7625,
-        "lever": 640,
-        "arbeitnow": 600,
-        "himalayas": 200,
-        "jobicy": 25,
-        "remoteok": 200,
-        "workingnomads": 72,
-        "wwr": 50
+        "greenhouse": 11441,
+        "lever": 959,
+        "arbeitnow": 900,
+        "himalayas": 300,
+        "jobicy": 38,
+        "remoteok": 300,
+        "workingnomads": 106,
+        "wwr": 75,
+        "remotive": 11
       },
       "by_location": {
-        "Remote India": 15,
-        "NCR Local": 2
+        "Remote India": 22,
+        "NCR Local": 3
       },
       "by_category": {
-        "ncr": 2,
-        "remote": 15
+        "ncr": 3,
+        "remote": 22
       },
       "companies": [
         "Adapty.io",
         "Camunda",
         "Circuithub",
+        "Clear Demand",
+        "Glean",
         "Oscilar",
         "Pennylane SAS",
         "Quikchex",
         "SkyCell AG",
+        "Twilio",
         "coinbase",
         "mongodb",
         "stripe"
@@ -416,6 +420,24 @@
           "company": "Adapty.io",
           "location": "Remote",
           "url": "https://www.arbeitnow.fr/jobs/companies/adaptyio/remote-developer-advocate-france-350338"
+        },
+        {
+          "title": "Machine Learning Engineer - Internship",
+          "company": "Clear Demand",
+          "location": "India",
+          "url": "https://himalayas.app/companies/clear-demand/jobs/machine-learning-engineer-internship?utm_source=api"
+        },
+        {
+          "title": "Platform Security Engineer",
+          "company": "Glean",
+          "location": "Remote",
+          "url": "https://weworkremotely.com/remote-jobs/glean-platform-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs"
+        },
+        {
+          "title": "Machine Learning Engineer (L3)",
+          "company": "Twilio",
+          "location": "Remote",
+          "url": "https://weworkremotely.com/remote-jobs/twilio-machine-learning-engineer-l3?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs"
         }
       ]
     }
