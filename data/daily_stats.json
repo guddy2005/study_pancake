@@ -360,6 +360,57 @@
           "url": "https://himalayas.app/companies/quikchex/jobs/ruby-on-rails-engineer?utm_source=api"
         }
       ]
+    },
+    "2026-12-27": {
+      "fetched": 4703,
+      "matched": 9,
+      "new": 1,
+      "invalid_urls": 0,
+      "duplicates": 8,
+      "rejected": {
+        "role": 1657,
+        "excluded_keyword": 2682,
+        "location": 280,
+        "experience": 75
+      },
+      "by_source": {
+        "greenhouse": 3810,
+        "lever": 320,
+        "arbeitnow": 300,
+        "himalayas": 100,
+        "jobicy": 12,
+        "remoteok": 100,
+        "workingnomads": 36,
+        "wwr": 25
+      },
+      "by_location": {
+        "Remote India": 8,
+        "NCR Local": 1
+      },
+      "by_category": {
+        "ncr": 1,
+        "remote": 8
+      },
+      "companies": [
+        "Camunda",
+        "Circuithub",
+        "Oscilar",
+        "Pennylane SAS",
+        "Quikchex",
+        "SkyCell AG",
+        "coinbase",
+        "mongodb",
+        "stripe"
+      ],
+      "source_errors": {},
+      "new_jobs": [
+        {
+          "title": "Full Stack Software Engineer",
+          "company": "SkyCell AG",
+          "location": "Remote",
+          "url": "https://remoteOK.com/remote-jobs/remote-full-stack-software-engineer-skycell-ag-1139530"
+        }
+      ]
     }
   },
   "sent_summaries": [
@@ -367,6 +418,7 @@
     "2026-12-22",
     "2026-12-23",
     "2026-12-24",
-    "2026-12-25"
+    "2026-12-25",
+    "2026-12-26"
   ]
 }
