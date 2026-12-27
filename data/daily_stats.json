@@ -362,35 +362,35 @@
       ]
     },
     "2026-12-27": {
-      "fetched": 14130,
-      "matched": 25,
+      "fetched": 18836,
+      "matched": 32,
       "new": 5,
       "invalid_urls": 0,
-      "duplicates": 20,
+      "duplicates": 27,
       "rejected": {
-        "role": 4950,
-        "excluded_keyword": 8092,
-        "location": 835,
-        "experience": 228
+        "role": 6550,
+        "excluded_keyword": 10831,
+        "location": 1119,
+        "experience": 304
       },
       "by_source": {
-        "greenhouse": 11441,
-        "lever": 959,
-        "arbeitnow": 900,
-        "himalayas": 300,
-        "jobicy": 38,
-        "remoteok": 300,
-        "workingnomads": 106,
-        "wwr": 75,
+        "greenhouse": 15256,
+        "lever": 1278,
+        "arbeitnow": 1200,
+        "himalayas": 400,
+        "jobicy": 51,
+        "remoteok": 400,
+        "workingnomads": 140,
+        "wwr": 100,
         "remotive": 11
       },
       "by_location": {
-        "Remote India": 22,
-        "NCR Local": 3
+        "Remote India": 28,
+        "NCR Local": 4
       },
       "by_category": {
-        "ncr": 3,
-        "remote": 22
+        "ncr": 4,
+        "remote": 28
       },
       "companies": [
         "Adapty.io",
