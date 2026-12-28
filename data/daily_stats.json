@@ -442,38 +442,40 @@
       ]
     },
     "2026-12-28": {
-      "fetched": 9405,
-      "matched": 15,
-      "new": 1,
+      "fetched": 14106,
+      "matched": 26,
+      "new": 6,
       "invalid_urls": 0,
-      "duplicates": 14,
+      "duplicates": 20,
       "rejected": {
-        "role": 3208,
-        "excluded_keyword": 5456,
-        "location": 572,
-        "experience": 154
+        "role": 4833,
+        "excluded_keyword": 8156,
+        "location": 859,
+        "experience": 232
       },
       "by_source": {
-        "greenhouse": 7627,
-        "lever": 637,
-        "arbeitnow": 600,
-        "himalayas": 200,
-        "jobicy": 23,
-        "remoteok": 200,
-        "workingnomads": 68,
-        "wwr": 50
+        "greenhouse": 11427,
+        "lever": 956,
+        "arbeitnow": 900,
+        "himalayas": 300,
+        "jobicy": 36,
+        "remoteok": 300,
+        "workingnomads": 102,
+        "wwr": 75,
+        "remotive": 10
       },
       "by_location": {
-        "Remote India": 13,
-        "NCR Local": 2
+        "Remote India": 23,
+        "NCR Local": 3
       },
       "by_category": {
-        "ncr": 2,
-        "remote": 13
+        "ncr": 3,
+        "remote": 23
       },
       "companies": [
         "Adapty.io",
         "Canibuild Au Pty Ltd",
+        "ElevenLabs",
         "Glean",
         "SkyCell AG",
         "Twilio",
@@ -488,6 +490,36 @@
           "company": "Canibuild Au Pty Ltd",
           "location": "India",
           "url": "https://himalayas.app/companies/canibuild-au-pty-ltd/jobs/ai-native-product-engineer?utm_source=api"
+        },
+        {
+          "title": "Android Engineer - Creative App",
+          "company": "ElevenLabs",
+          "location": "Remote",
+          "url": "https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-android-engineer-creative-app-146110"
+        },
+        {
+          "title": "Mobile Engineer - ElevenMusic",
+          "company": "ElevenLabs",
+          "location": "Remote",
+          "url": "https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-mobile-engineer-elevenmusic-258275"
+        },
+        {
+          "title": "Full-Stack Engineer - ElevenCreative Enterprise",
+          "company": "ElevenLabs",
+          "location": "Remote",
+          "url": "https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-full-stack-engineer-elevencreative-enterprise-74494"
+        },
+        {
+          "title": "Full-Stack Engineer - Ads Engine",
+          "company": "ElevenLabs",
+          "location": "Remote",
+          "url": "https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-full-stack-engineer-ads-engine-267944"
+        },
+        {
+          "title": "Full-Stack Engineer - Creative Agents",
+          "company": "ElevenLabs",
+          "location": "Remote",
+          "url": "https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-full-stack-engineer-creative-agents-126813"
         }
       ]
     }
