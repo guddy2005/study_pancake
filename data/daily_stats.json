@@ -442,37 +442,38 @@
       ]
     },
     "2026-12-28": {
-      "fetched": 4704,
-      "matched": 7,
-      "new": 0,
+      "fetched": 9405,
+      "matched": 15,
+      "new": 1,
       "invalid_urls": 0,
-      "duplicates": 7,
+      "duplicates": 14,
       "rejected": {
-        "role": 1602,
-        "excluded_keyword": 2730,
-        "location": 288,
-        "experience": 77
+        "role": 3208,
+        "excluded_keyword": 5456,
+        "location": 572,
+        "experience": 154
       },
       "by_source": {
-        "greenhouse": 3815,
-        "lever": 319,
-        "arbeitnow": 300,
-        "himalayas": 100,
-        "jobicy": 11,
-        "remoteok": 100,
-        "workingnomads": 34,
-        "wwr": 25
+        "greenhouse": 7627,
+        "lever": 637,
+        "arbeitnow": 600,
+        "himalayas": 200,
+        "jobicy": 23,
+        "remoteok": 200,
+        "workingnomads": 68,
+        "wwr": 50
       },
       "by_location": {
-        "Remote India": 6,
-        "NCR Local": 1
+        "Remote India": 13,
+        "NCR Local": 2
       },
       "by_category": {
-        "ncr": 1,
-        "remote": 6
+        "ncr": 2,
+        "remote": 13
       },
       "companies": [
         "Adapty.io",
+        "Canibuild Au Pty Ltd",
         "Glean",
         "SkyCell AG",
         "Twilio",
@@ -481,7 +482,14 @@
         "stripe"
       ],
       "source_errors": {},
-      "new_jobs": []
+      "new_jobs": [
+        {
+          "title": "AI-Native Product Engineer",
+          "company": "Canibuild Au Pty Ltd",
+          "location": "India",
+          "url": "https://himalayas.app/companies/canibuild-au-pty-ltd/jobs/ai-native-product-engineer?utm_source=api"
+        }
+      ]
     }
   },
   "sent_summaries": [
