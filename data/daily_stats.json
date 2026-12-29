@@ -522,6 +522,70 @@
           "url": "https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-full-stack-engineer-creative-agents-126813"
         }
       ]
+    },
+    "2026-12-29": {
+      "fetched": 4687,
+      "matched": 14,
+      "new": 3,
+      "invalid_urls": 0,
+      "duplicates": 11,
+      "rejected": {
+        "role": 1625,
+        "excluded_keyword": 2693,
+        "location": 278,
+        "experience": 77
+      },
+      "by_source": {
+        "greenhouse": 3796,
+        "lever": 320,
+        "arbeitnow": 300,
+        "himalayas": 100,
+        "jobicy": 12,
+        "remoteok": 100,
+        "workingnomads": 34,
+        "wwr": 25
+      },
+      "by_location": {
+        "Remote India": 13,
+        "NCR Local": 1
+      },
+      "by_category": {
+        "ncr": 1,
+        "remote": 13
+      },
+      "companies": [
+        "Capgemini Technology Services",
+        "Delta Exchange",
+        "ElevenLabs",
+        "Glean",
+        "SkyCell AG",
+        "TECHFUND",
+        "Twilio",
+        "coinbase",
+        "mongodb",
+        "stripe"
+      ],
+      "source_errors": {},
+      "new_jobs": [
+        {
+          "title": "AI Evaluation Engineer",
+          "company": "Delta Exchange",
+          "location": "India",
+          "url": "https://himalayas.app/companies/delta-exchange/jobs/ai-evaluation-engineer?utm_source=api"
+        },
+        {
+          "title": "AI Security Engineer",
+          "company": "TECHFUND",
+          "location": "Remote",
+          "url": "https://himalayas.app/companies/techfund/jobs/ai-security-engineer?utm_source=api"
+        },
+        {
+          "title": "FBS SAP PaPM Developer",
+          "company": "Capgemini Technology Services",
+          "location": "India",
+          "url": "https://himalayas.app/companies/capgemini-technology-services/jobs/fbs-sap-papm-developer?utm_source=api"
+        }
+      ]
     }
   },
   "sent_summaries": [
@@ -531,6 +595,7 @@
     "2026-12-24",
     "2026-12-25",
     "2026-12-26",
-    "2026-12-27"
+    "2026-12-27",
+    "2026-12-28"
   ]
 }
