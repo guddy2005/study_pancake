@@ -524,40 +524,42 @@
       ]
     },
     "2026-12-29": {
-      "fetched": 4687,
-      "matched": 14,
-      "new": 3,
+      "fetched": 9370,
+      "matched": 32,
+      "new": 12,
       "invalid_urls": 0,
-      "duplicates": 11,
+      "duplicates": 20,
       "rejected": {
-        "role": 1625,
-        "excluded_keyword": 2693,
-        "location": 278,
-        "experience": 77
+        "role": 3231,
+        "excluded_keyword": 5392,
+        "location": 564,
+        "experience": 151
       },
       "by_source": {
-        "greenhouse": 3796,
-        "lever": 320,
-        "arbeitnow": 300,
-        "himalayas": 100,
-        "jobicy": 12,
-        "remoteok": 100,
-        "workingnomads": 34,
-        "wwr": 25
+        "greenhouse": 7590,
+        "lever": 636,
+        "arbeitnow": 600,
+        "himalayas": 200,
+        "jobicy": 26,
+        "remoteok": 200,
+        "workingnomads": 68,
+        "wwr": 50
       },
       "by_location": {
-        "Remote India": 13,
-        "NCR Local": 1
+        "Remote India": 30,
+        "NCR Local": 2
       },
       "by_category": {
-        "ncr": 1,
-        "remote": 13
+        "ncr": 2,
+        "remote": 30
       },
       "companies": [
+        "Acclaro",
         "Capgemini Technology Services",
         "Delta Exchange",
         "ElevenLabs",
         "Glean",
+        "Rezifi",
         "SkyCell AG",
         "TECHFUND",
         "Twilio",
@@ -584,6 +586,60 @@
           "company": "Capgemini Technology Services",
           "location": "India",
           "url": "https://himalayas.app/companies/capgemini-technology-services/jobs/fbs-sap-papm-developer?utm_source=api"
+        },
+        {
+          "title": "Full Stack Developer Fresher",
+          "company": "Rezifi",
+          "location": "India",
+          "url": "https://himalayas.app/companies/rezifi/jobs/fresher-software-developer?utm_source=api"
+        },
+        {
+          "title": "Frontend Developer Fresher",
+          "company": "Rezifi",
+          "location": "India",
+          "url": "https://himalayas.app/companies/rezifi/jobs/fresher-react-js-developer?utm_source=api"
+        },
+        {
+          "title": "AI Engineer Fresher",
+          "company": "Rezifi",
+          "location": "India",
+          "url": "https://himalayas.app/companies/rezifi/jobs/fresher-ai-developer?utm_source=api"
+        },
+        {
+          "title": "Backend Developer Fresher",
+          "company": "Rezifi",
+          "location": "India",
+          "url": "https://himalayas.app/companies/rezifi/jobs/fresher-back-end-developer?utm_source=api"
+        },
+        {
+          "title": "Full Stack Node.js Developer",
+          "company": "Rezifi",
+          "location": "India",
+          "url": "https://himalayas.app/companies/rezifi/jobs/react-full-stack-developer?utm_source=api"
+        },
+        {
+          "title": "React.js Developer",
+          "company": "Rezifi",
+          "location": "India",
+          "url": "https://himalayas.app/companies/rezifi/jobs/frontend-web-developer?utm_source=api"
+        },
+        {
+          "title": "Generative AI Developer",
+          "company": "Rezifi",
+          "location": "India",
+          "url": "https://himalayas.app/companies/rezifi/jobs/gen-ai-engineer?utm_source=api"
+        },
+        {
+          "title": "Backend Node.js Developer",
+          "company": "Rezifi",
+          "location": "India",
+          "url": "https://himalayas.app/companies/rezifi/jobs/node-js-developer?utm_source=api"
+        },
+        {
+          "title": "AI Infrastructure Engineer",
+          "company": "Acclaro",
+          "location": "India",
+          "url": "https://himalayas.app/companies/acclaro/jobs/ai-infrastructure-engineer?utm_source=api"
         }
       ]
     }
