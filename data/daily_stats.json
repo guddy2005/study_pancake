@@ -524,34 +524,35 @@
       ]
     },
     "2026-12-29": {
-      "fetched": 9370,
-      "matched": 32,
+      "fetched": 14047,
+      "matched": 36,
       "new": 12,
       "invalid_urls": 0,
-      "duplicates": 20,
+      "duplicates": 24,
       "rejected": {
-        "role": 3231,
-        "excluded_keyword": 5392,
-        "location": 564,
-        "experience": 151
+        "role": 4867,
+        "excluded_keyword": 8070,
+        "location": 846,
+        "experience": 228
       },
       "by_source": {
-        "greenhouse": 7590,
-        "lever": 636,
-        "arbeitnow": 600,
-        "himalayas": 200,
-        "jobicy": 26,
-        "remoteok": 200,
-        "workingnomads": 68,
-        "wwr": 50
+        "greenhouse": 11366,
+        "lever": 952,
+        "arbeitnow": 900,
+        "himalayas": 300,
+        "jobicy": 41,
+        "remoteok": 300,
+        "workingnomads": 103,
+        "wwr": 75,
+        "remotive": 10
       },
       "by_location": {
-        "Remote India": 30,
-        "NCR Local": 2
+        "Remote India": 33,
+        "NCR Local": 3
       },
       "by_category": {
-        "ncr": 2,
-        "remote": 30
+        "ncr": 3,
+        "remote": 33
       },
       "companies": [
         "Acclaro",
