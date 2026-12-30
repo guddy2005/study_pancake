@@ -645,37 +645,39 @@
       ]
     },
     "2026-12-30": {
-      "fetched": 14009,
-      "matched": 13,
-      "new": 1,
+      "fetched": 18662,
+      "matched": 20,
+      "new": 3,
       "invalid_urls": 0,
-      "duplicates": 12,
+      "duplicates": 17,
       "rejected": {
-        "role": 4913,
-        "excluded_keyword": 7987,
-        "location": 863,
-        "experience": 233
+        "role": 6575,
+        "excluded_keyword": 10611,
+        "location": 1147,
+        "experience": 309
       },
       "by_source": {
-        "greenhouse": 11320,
-        "lever": 944,
-        "arbeitnow": 900,
-        "himalayas": 300,
-        "jobicy": 55,
-        "remoteok": 300,
-        "workingnomads": 105,
-        "wwr": 75,
+        "greenhouse": 15081,
+        "lever": 1258,
+        "arbeitnow": 1200,
+        "himalayas": 400,
+        "jobicy": 73,
+        "remoteok": 400,
+        "workingnomads": 140,
+        "wwr": 100,
         "remotive": 10
       },
       "by_location": {
-        "Remote India": 10,
-        "NCR Local": 3
+        "Remote India": 16,
+        "NCR Local": 4
       },
       "by_category": {
-        "ncr": 3,
-        "remote": 10
+        "ncr": 4,
+        "remote": 16
       },
       "companies": [
+        "Call a Human",
+        "GitLab",
         "Neuroscale AI",
         "SkyCell AG",
         "coinbase",
@@ -689,6 +691,18 @@
           "company": "Neuroscale AI",
           "location": "Remote",
           "url": "https://remoteOK.com/remote-jobs/remote-founding-software-engineer-neuroscale-ai-1139578"
+        },
+        {
+          "title": "AI Engineer",
+          "company": "Call a Human",
+          "location": "Remote",
+          "url": "https://himalayas.app/companies/call-a-human/jobs/ai-engineer?utm_source=api"
+        },
+        {
+          "title": "Backend Engineer (Go), Primitives: Workflow Engine",
+          "company": "GitLab",
+          "location": "Remote",
+          "url": "https://weworkremotely.com/remote-jobs/gitlab-backend-engineer-go-primitives-workflow-engine?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs"
         }
       ]
     }
