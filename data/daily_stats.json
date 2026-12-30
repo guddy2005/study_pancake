@@ -643,6 +643,45 @@
           "url": "https://himalayas.app/companies/acclaro/jobs/ai-infrastructure-engineer?utm_source=api"
         }
       ]
+    },
+    "2026-12-30": {
+      "fetched": 4668,
+      "matched": 4,
+      "new": 0,
+      "invalid_urls": 0,
+      "duplicates": 4,
+      "rejected": {
+        "role": 1633,
+        "excluded_keyword": 2672,
+        "location": 284,
+        "experience": 75
+      },
+      "by_source": {
+        "greenhouse": 3774,
+        "lever": 316,
+        "arbeitnow": 300,
+        "himalayas": 100,
+        "jobicy": 18,
+        "remoteok": 100,
+        "workingnomads": 35,
+        "wwr": 25
+      },
+      "by_location": {
+        "Remote India": 3,
+        "NCR Local": 1
+      },
+      "by_category": {
+        "ncr": 1,
+        "remote": 3
+      },
+      "companies": [
+        "SkyCell AG",
+        "coinbase",
+        "mongodb",
+        "stripe"
+      ],
+      "source_errors": {},
+      "new_jobs": []
     }
   },
   "sent_summaries": [
@@ -653,6 +692,7 @@
     "2026-12-25",
     "2026-12-26",
     "2026-12-27",
-    "2026-12-28"
+    "2026-12-28",
+    "2026-12-29"
   ]
 }
