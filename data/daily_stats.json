@@ -645,43 +645,52 @@
       ]
     },
     "2026-12-30": {
-      "fetched": 9333,
-      "matched": 8,
-      "new": 0,
+      "fetched": 14009,
+      "matched": 13,
+      "new": 1,
       "invalid_urls": 0,
-      "duplicates": 8,
+      "duplicates": 12,
       "rejected": {
-        "role": 3252,
-        "excluded_keyword": 5345,
-        "location": 573,
-        "experience": 155
+        "role": 4913,
+        "excluded_keyword": 7987,
+        "location": 863,
+        "experience": 233
       },
       "by_source": {
-        "greenhouse": 7547,
-        "lever": 630,
-        "arbeitnow": 600,
-        "himalayas": 200,
-        "jobicy": 36,
-        "remoteok": 200,
-        "workingnomads": 70,
-        "wwr": 50
+        "greenhouse": 11320,
+        "lever": 944,
+        "arbeitnow": 900,
+        "himalayas": 300,
+        "jobicy": 55,
+        "remoteok": 300,
+        "workingnomads": 105,
+        "wwr": 75,
+        "remotive": 10
       },
       "by_location": {
-        "Remote India": 6,
-        "NCR Local": 2
+        "Remote India": 10,
+        "NCR Local": 3
       },
       "by_category": {
-        "ncr": 2,
-        "remote": 6
+        "ncr": 3,
+        "remote": 10
       },
       "companies": [
+        "Neuroscale AI",
         "SkyCell AG",
         "coinbase",
         "mongodb",
         "stripe"
       ],
       "source_errors": {},
-      "new_jobs": []
+      "new_jobs": [
+        {
+          "title": "Founding Software Engineer",
+          "company": "Neuroscale AI",
+          "location": "Remote",
+          "url": "https://remoteOK.com/remote-jobs/remote-founding-software-engineer-neuroscale-ai-1139578"
+        }
+      ]
     }
   },
   "sent_summaries": [
