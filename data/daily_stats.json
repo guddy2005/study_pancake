@@ -645,34 +645,34 @@
       ]
     },
     "2026-12-30": {
-      "fetched": 4668,
-      "matched": 4,
+      "fetched": 9333,
+      "matched": 8,
       "new": 0,
       "invalid_urls": 0,
-      "duplicates": 4,
+      "duplicates": 8,
       "rejected": {
-        "role": 1633,
-        "excluded_keyword": 2672,
-        "location": 284,
-        "experience": 75
+        "role": 3252,
+        "excluded_keyword": 5345,
+        "location": 573,
+        "experience": 155
       },
       "by_source": {
-        "greenhouse": 3774,
-        "lever": 316,
-        "arbeitnow": 300,
-        "himalayas": 100,
-        "jobicy": 18,
-        "remoteok": 100,
-        "workingnomads": 35,
-        "wwr": 25
+        "greenhouse": 7547,
+        "lever": 630,
+        "arbeitnow": 600,
+        "himalayas": 200,
+        "jobicy": 36,
+        "remoteok": 200,
+        "workingnomads": 70,
+        "wwr": 50
       },
       "by_location": {
-        "Remote India": 3,
-        "NCR Local": 1
+        "Remote India": 6,
+        "NCR Local": 2
       },
       "by_category": {
-        "ncr": 1,
-        "remote": 3
+        "ncr": 2,
+        "remote": 6
       },
       "companies": [
         "SkyCell AG",
