@@ -705,6 +705,47 @@
           "url": "https://weworkremotely.com/remote-jobs/gitlab-backend-engineer-go-primitives-workflow-engine?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs"
         }
       ]
+    },
+    "2026-12-31": {
+      "fetched": 4652,
+      "matched": 6,
+      "new": 0,
+      "invalid_urls": 0,
+      "duplicates": 6,
+      "rejected": {
+        "role": 1658,
+        "excluded_keyword": 2627,
+        "location": 288,
+        "experience": 73
+      },
+      "by_source": {
+        "greenhouse": 3760,
+        "lever": 314,
+        "arbeitnow": 300,
+        "himalayas": 100,
+        "jobicy": 18,
+        "remoteok": 100,
+        "workingnomads": 35,
+        "wwr": 25
+      },
+      "by_location": {
+        "Remote India": 5,
+        "NCR Local": 1
+      },
+      "by_category": {
+        "ncr": 1,
+        "remote": 5
+      },
+      "companies": [
+        "GitLab",
+        "Neuroscale AI",
+        "SkyCell AG",
+        "coinbase",
+        "mongodb",
+        "stripe"
+      ],
+      "source_errors": {},
+      "new_jobs": []
     }
   },
   "sent_summaries": [
@@ -716,6 +757,7 @@
     "2026-12-26",
     "2026-12-27",
     "2026-12-28",
-    "2026-12-29"
+    "2026-12-29",
+    "2026-12-30"
   ]
 }
