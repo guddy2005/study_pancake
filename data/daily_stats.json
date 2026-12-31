@@ -707,36 +707,38 @@
       ]
     },
     "2026-12-31": {
-      "fetched": 9306,
-      "matched": 14,
-      "new": 2,
+      "fetched": 13968,
+      "matched": 22,
+      "new": 3,
       "invalid_urls": 0,
-      "duplicates": 12,
+      "duplicates": 19,
       "rejected": {
-        "role": 3266,
-        "excluded_keyword": 5297,
-        "location": 582,
-        "experience": 147
+        "role": 4898,
+        "excluded_keyword": 7958,
+        "location": 869,
+        "experience": 221
       },
       "by_source": {
-        "greenhouse": 7518,
-        "lever": 630,
-        "arbeitnow": 600,
-        "himalayas": 200,
-        "jobicy": 38,
-        "remoteok": 200,
-        "workingnomads": 70,
-        "wwr": 50
+        "greenhouse": 11276,
+        "lever": 946,
+        "arbeitnow": 900,
+        "himalayas": 300,
+        "jobicy": 57,
+        "remoteok": 300,
+        "workingnomads": 105,
+        "wwr": 75,
+        "remotive": 9
       },
       "by_location": {
-        "Remote India": 12,
-        "NCR Local": 2
+        "Remote India": 19,
+        "NCR Local": 3
       },
       "by_category": {
-        "ncr": 2,
-        "remote": 12
+        "ncr": 3,
+        "remote": 19
       },
       "companies": [
+        "Carrot",
         "GitLab",
         "Neuroscale AI",
         "Ruvixx",
@@ -759,6 +761,12 @@
           "company": "Twilio",
           "location": "Remote",
           "url": "https://weworkremotely.com/remote-jobs/twilio-machine-learning-engineer-4?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs"
+        },
+        {
+          "title": "Software Engineer",
+          "company": "Carrot",
+          "location": "Remote",
+          "url": "https://weworkremotely.com/remote-jobs/carrot-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs"
         }
       ]
     }
