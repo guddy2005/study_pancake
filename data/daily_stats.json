@@ -707,45 +707,60 @@
       ]
     },
     "2026-12-31": {
-      "fetched": 4652,
-      "matched": 6,
-      "new": 0,
+      "fetched": 9306,
+      "matched": 14,
+      "new": 2,
       "invalid_urls": 0,
-      "duplicates": 6,
+      "duplicates": 12,
       "rejected": {
-        "role": 1658,
-        "excluded_keyword": 2627,
-        "location": 288,
-        "experience": 73
+        "role": 3266,
+        "excluded_keyword": 5297,
+        "location": 582,
+        "experience": 147
       },
       "by_source": {
-        "greenhouse": 3760,
-        "lever": 314,
-        "arbeitnow": 300,
-        "himalayas": 100,
-        "jobicy": 18,
-        "remoteok": 100,
-        "workingnomads": 35,
-        "wwr": 25
+        "greenhouse": 7518,
+        "lever": 630,
+        "arbeitnow": 600,
+        "himalayas": 200,
+        "jobicy": 38,
+        "remoteok": 200,
+        "workingnomads": 70,
+        "wwr": 50
       },
       "by_location": {
-        "Remote India": 5,
-        "NCR Local": 1
+        "Remote India": 12,
+        "NCR Local": 2
       },
       "by_category": {
-        "ncr": 1,
-        "remote": 5
+        "ncr": 2,
+        "remote": 12
       },
       "companies": [
         "GitLab",
         "Neuroscale AI",
+        "Ruvixx",
         "SkyCell AG",
+        "Twilio",
         "coinbase",
         "mongodb",
         "stripe"
       ],
       "source_errors": {},
-      "new_jobs": []
+      "new_jobs": [
+        {
+          "title": "SEA - Engagement Specialist \u2013 Compliance & Software Anti-Piracy Initiatives",
+          "company": "Ruvixx",
+          "location": "Remote",
+          "url": "https://weworkremotely.com/remote-jobs/ruvixx-sea-engagement-specialist-compliance-software-anti-piracy-initiatives?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs"
+        },
+        {
+          "title": "Machine Learning Engineer 4",
+          "company": "Twilio",
+          "location": "Remote",
+          "url": "https://weworkremotely.com/remote-jobs/twilio-machine-learning-engineer-4?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs"
+        }
+      ]
     }
   },
   "sent_summaries": [
