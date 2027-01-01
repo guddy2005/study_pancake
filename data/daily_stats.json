@@ -769,6 +769,49 @@
           "url": "https://weworkremotely.com/remote-jobs/carrot-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs"
         }
       ]
+    },
+    "2027-01-01": {
+      "fetched": 4650,
+      "matched": 8,
+      "new": 0,
+      "invalid_urls": 0,
+      "duplicates": 8,
+      "rejected": {
+        "role": 1610,
+        "excluded_keyword": 2662,
+        "location": 292,
+        "experience": 78
+      },
+      "by_source": {
+        "greenhouse": 3754,
+        "lever": 316,
+        "arbeitnow": 300,
+        "himalayas": 100,
+        "jobicy": 19,
+        "remoteok": 100,
+        "workingnomads": 36,
+        "wwr": 25
+      },
+      "by_location": {
+        "Remote India": 7,
+        "NCR Local": 1
+      },
+      "by_category": {
+        "ncr": 1,
+        "remote": 7
+      },
+      "companies": [
+        "Carrot",
+        "Neuroscale AI",
+        "Ruvixx",
+        "SkyCell AG",
+        "Twilio",
+        "coinbase",
+        "mongodb",
+        "stripe"
+      ],
+      "source_errors": {},
+      "new_jobs": []
     }
   },
   "sent_summaries": [
@@ -781,6 +824,7 @@
     "2026-12-27",
     "2026-12-28",
     "2026-12-29",
-    "2026-12-30"
+    "2026-12-30",
+    "2026-12-31"
   ]
 }
