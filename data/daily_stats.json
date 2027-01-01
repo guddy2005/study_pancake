@@ -771,47 +771,69 @@
       ]
     },
     "2027-01-01": {
-      "fetched": 4650,
-      "matched": 8,
-      "new": 0,
+      "fetched": 9299,
+      "matched": 17,
+      "new": 3,
       "invalid_urls": 0,
-      "duplicates": 8,
+      "duplicates": 14,
       "rejected": {
-        "role": 1610,
-        "excluded_keyword": 2662,
-        "location": 292,
-        "experience": 78
+        "role": 3204,
+        "excluded_keyword": 5335,
+        "location": 582,
+        "experience": 160
       },
       "by_source": {
-        "greenhouse": 3754,
-        "lever": 316,
-        "arbeitnow": 300,
-        "himalayas": 100,
-        "jobicy": 19,
-        "remoteok": 100,
-        "workingnomads": 36,
-        "wwr": 25
+        "greenhouse": 7506,
+        "lever": 632,
+        "arbeitnow": 600,
+        "himalayas": 200,
+        "jobicy": 39,
+        "remoteok": 200,
+        "workingnomads": 72,
+        "wwr": 50
       },
       "by_location": {
-        "Remote India": 7,
-        "NCR Local": 1
+        "Remote India": 15,
+        "NCR Local": 2
       },
       "by_category": {
-        "ncr": 1,
-        "remote": 7
+        "ncr": 2,
+        "remote": 15
       },
       "companies": [
         "Carrot",
         "Neuroscale AI",
+        "Reddit",
         "Ruvixx",
+        "SentiLink",
         "SkyCell AG",
+        "Stripe",
         "Twilio",
         "coinbase",
         "mongodb",
         "stripe"
       ],
       "source_errors": {},
-      "new_jobs": []
+      "new_jobs": [
+        {
+          "title": "Founding Mobile Software Engineer",
+          "company": "SentiLink",
+          "location": "Remote",
+          "url": "https://weworkremotely.com/remote-jobs/sentilink-founding-mobile-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs"
+        },
+        {
+          "title": "Full-Stack Software Engineer, Signals",
+          "company": "Reddit",
+          "location": "Remote",
+          "url": "https://weworkremotely.com/remote-jobs/reddit-full-stack-software-engineer-signals?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs"
+        },
+        {
+          "title": "Integration Engineer (Chicago)",
+          "company": "Stripe",
+          "location": "Remote",
+          "url": "https://weworkremotely.com/remote-jobs/stripe-integration-engineer-chicago?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs"
+        }
+      ]
     }
   },
   "sent_summaries": [
