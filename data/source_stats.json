@@ -1,48 +1,48 @@
 {
   "greenhouse": {
-    "total_fetched": 169745,
+    "total_fetched": 173497,
     "total_errors": 0,
-    "last_success": "2027-01-02T13:25:43.120362+00:00"
+    "last_success": "2027-01-02T19:03:34.846058+00:00"
   },
   "lever": {
-    "total_fetched": 14269,
+    "total_fetched": 14585,
     "total_errors": 2,
-    "last_success": "2027-01-02T13:25:44.874349+00:00",
+    "last_success": "2027-01-02T19:03:44.103400+00:00",
     "last_error": "502 Server Error: Bad Gateway for url: https://api.lever.co/v0/postings/cred?mode=json"
   },
   "arbeitnow": {
-    "total_fetched": 13500,
+    "total_fetched": 13800,
     "total_errors": 0,
-    "last_success": "2027-01-02T13:25:45.754752+00:00"
+    "last_success": "2027-01-02T19:03:44.860697+00:00"
   },
   "himalayas": {
-    "total_fetched": 4500,
+    "total_fetched": 4600,
     "total_errors": 0,
-    "last_success": "2027-01-02T13:25:46.913802+00:00"
+    "last_success": "2027-01-02T19:03:45.069271+00:00"
   },
   "jobicy": {
-    "total_fetched": 831,
+    "total_fetched": 854,
     "total_errors": 0,
-    "last_success": "2027-01-02T13:25:47.174216+00:00"
+    "last_success": "2027-01-02T19:03:45.291922+00:00"
   },
   "remoteok": {
-    "total_fetched": 4495,
+    "total_fetched": 4595,
     "total_errors": 0,
-    "last_success": "2027-01-02T13:25:47.645086+00:00"
+    "last_success": "2027-01-02T19:03:45.763871+00:00"
   },
   "remotive": {
-    "total_fetched": 132,
+    "total_fetched": 141,
     "total_errors": 0,
-    "last_success": "2027-01-02T13:25:48.402037+00:00"
+    "last_success": "2027-01-02T19:03:48.455545+00:00"
   },
   "workingnomads": {
-    "total_fetched": 1349,
+    "total_fetched": 1383,
     "total_errors": 0,
-    "last_success": "2027-01-02T13:25:48.289551+00:00"
+    "last_success": "2027-01-02T19:03:45.877612+00:00"
   },
   "wwr": {
-    "total_fetched": 950,
+    "total_fetched": 975,
     "total_errors": 0,
-    "last_success": "2027-01-02T13:25:48.401948+00:00"
+    "last_success": "2027-01-02T19:03:48.409044+00:00"
   }
 }

@@ -837,37 +837,41 @@
       ]
     },
     "2027-01-02": {
-      "fetched": 9292,
-      "matched": 16,
-      "new": 2,
+      "fetched": 13951,
+      "matched": 29,
+      "new": 8,
       "invalid_urls": 0,
-      "duplicates": 14,
+      "duplicates": 21,
       "rejected": {
-        "role": 3238,
-        "excluded_keyword": 5306,
-        "location": 562,
-        "experience": 169
+        "role": 4867,
+        "excluded_keyword": 7963,
+        "location": 841,
+        "experience": 250
       },
       "by_source": {
-        "greenhouse": 7499,
-        "lever": 632,
-        "arbeitnow": 600,
-        "himalayas": 200,
-        "jobicy": 42,
-        "remoteok": 200,
-        "workingnomads": 69,
-        "wwr": 50
+        "greenhouse": 11251,
+        "lever": 948,
+        "arbeitnow": 900,
+        "himalayas": 300,
+        "jobicy": 65,
+        "remoteok": 300,
+        "workingnomads": 103,
+        "wwr": 75,
+        "remotive": 9
       },
       "by_location": {
-        "Remote India": 14,
-        "NCR Local": 2
+        "Remote India": 26,
+        "NCR Local": 3
       },
       "by_category": {
-        "ncr": 2,
-        "remote": 14
+        "ncr": 3,
+        "remote": 26
       },
       "companies": [
         "Camunda",
+        "Climavision",
+        "Databricks",
+        "GitLab",
         "Neuroscale AI",
         "Reddit",
         "SentiLink",
@@ -875,6 +879,7 @@
         "Stripe",
         "Vigilbase",
         "coinbase",
+        "gitlab",
         "mongodb",
         "stripe"
       ],
@@ -891,6 +896,42 @@
           "company": "Vigilbase",
           "location": "Afghanistan, Armenia, Azerbaijan, Bahrain, Bangladesh, Bhutan, Brunei Darussalam, Cambodia, China, Georgia, Hong Kong, India, Indonesia, Iran, Iraq, Israel, Japan, Jordan, Kazakhstan, Kuwait, Kyrgyzstan, Lao People's Democratic Republic, Lebanon, Macao, Malaysia, Maldives, Mongolia, Myanmar, Nepal, Oman, Pakistan, Palestine, State of, Philippines, Qatar, Russian Federation, Saudi Arabia, Singapore, South Korea, Sri Lanka, Syrian Arab Republic, Taiwan, Tajikistan, Thailand, Timor-Leste, Turkey, Turkmenistan, United Arab Emirates, Uzbekistan, Vietnam, Yemen",
           "url": "https://himalayas.app/companies/vigilbase/jobs/cloudflare-security-engineer-asia?utm_source=api"
+        },
+        {
+          "title": "Threat Research Engineer, Security Factory: Threat Research",
+          "company": "gitlab",
+          "location": "Remote",
+          "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-threat-research-engineer-security-factory-threat-research-480662"
+        },
+        {
+          "title": "BackendEngineer, Source Code: Repository Services (Ruby)",
+          "company": "GitLab",
+          "location": "Remote",
+          "url": "https://weworkremotely.com/remote-jobs/gitlab-backendengineer-source-code-repository-services-ruby?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs"
+        },
+        {
+          "title": "Backend Engineer, Source Code: Repository Services (Ruby)",
+          "company": "GitLab",
+          "location": "Remote",
+          "url": "https://weworkremotely.com/remote-jobs/gitlab-backend-engineer-source-code-repository-services-ruby?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs"
+        },
+        {
+          "title": "Front End Software Engineer, Consumer Engineering",
+          "company": "Reddit",
+          "location": "Remote",
+          "url": "https://weworkremotely.com/remote-jobs/reddit-front-end-software-engineer-consumer-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs"
+        },
+        {
+          "title": "Forward Deployed Engineer",
+          "company": "Databricks",
+          "location": "Remote",
+          "url": "https://weworkremotely.com/remote-jobs/databricks-forward-deployed-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs"
+        },
+        {
+          "title": "Data Platform Engineer",
+          "company": "Climavision",
+          "location": "Remote",
+          "url": "https://weworkremotely.com/remote-jobs/climavision-data-platform-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs"
         }
       ]
     }
