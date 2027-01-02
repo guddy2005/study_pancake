@@ -771,35 +771,35 @@
       ]
     },
     "2027-01-01": {
-      "fetched": 13955,
-      "matched": 26,
+      "fetched": 18601,
+      "matched": 34,
       "new": 3,
       "invalid_urls": 0,
-      "duplicates": 23,
+      "duplicates": 31,
       "rejected": {
-        "role": 4837,
-        "excluded_keyword": 7967,
-        "location": 880,
-        "experience": 243
+        "role": 6470,
+        "excluded_keyword": 10603,
+        "location": 1167,
+        "experience": 324
       },
       "by_source": {
-        "greenhouse": 11258,
-        "lever": 948,
-        "arbeitnow": 900,
-        "himalayas": 300,
-        "jobicy": 58,
-        "remoteok": 300,
-        "workingnomads": 107,
-        "wwr": 75,
+        "greenhouse": 15009,
+        "lever": 1264,
+        "arbeitnow": 1200,
+        "himalayas": 400,
+        "jobicy": 77,
+        "remoteok": 400,
+        "workingnomads": 142,
+        "wwr": 100,
         "remotive": 9
       },
       "by_location": {
-        "Remote India": 23,
-        "NCR Local": 3
+        "Remote India": 30,
+        "NCR Local": 4
       },
       "by_category": {
-        "ncr": 3,
-        "remote": 23
+        "ncr": 4,
+        "remote": 30
       },
       "companies": [
         "Carrot",
