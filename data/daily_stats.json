@@ -835,6 +835,49 @@
           "url": "https://weworkremotely.com/remote-jobs/stripe-integration-engineer-chicago?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs"
         }
       ]
+    },
+    "2027-01-02": {
+      "fetched": 4644,
+      "matched": 8,
+      "new": 0,
+      "invalid_urls": 0,
+      "duplicates": 8,
+      "rejected": {
+        "role": 1616,
+        "excluded_keyword": 2655,
+        "location": 281,
+        "experience": 83
+      },
+      "by_source": {
+        "greenhouse": 3747,
+        "lever": 316,
+        "arbeitnow": 300,
+        "himalayas": 100,
+        "jobicy": 21,
+        "remoteok": 100,
+        "workingnomads": 35,
+        "wwr": 25
+      },
+      "by_location": {
+        "Remote India": 7,
+        "NCR Local": 1
+      },
+      "by_category": {
+        "ncr": 1,
+        "remote": 7
+      },
+      "companies": [
+        "Neuroscale AI",
+        "Reddit",
+        "SentiLink",
+        "SkyCell AG",
+        "Stripe",
+        "coinbase",
+        "mongodb",
+        "stripe"
+      ],
+      "source_errors": {},
+      "new_jobs": []
     }
   },
   "sent_summaries": [
@@ -848,6 +891,7 @@
     "2026-12-28",
     "2026-12-29",
     "2026-12-30",
-    "2026-12-31"
+    "2026-12-31",
+    "2027-01-01"
   ]
 }
