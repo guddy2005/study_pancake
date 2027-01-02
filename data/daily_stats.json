@@ -837,47 +837,62 @@
       ]
     },
     "2027-01-02": {
-      "fetched": 4644,
-      "matched": 8,
-      "new": 0,
+      "fetched": 9292,
+      "matched": 16,
+      "new": 2,
       "invalid_urls": 0,
-      "duplicates": 8,
+      "duplicates": 14,
       "rejected": {
-        "role": 1616,
-        "excluded_keyword": 2655,
-        "location": 281,
-        "experience": 83
+        "role": 3238,
+        "excluded_keyword": 5306,
+        "location": 562,
+        "experience": 169
       },
       "by_source": {
-        "greenhouse": 3747,
-        "lever": 316,
-        "arbeitnow": 300,
-        "himalayas": 100,
-        "jobicy": 21,
-        "remoteok": 100,
-        "workingnomads": 35,
-        "wwr": 25
+        "greenhouse": 7499,
+        "lever": 632,
+        "arbeitnow": 600,
+        "himalayas": 200,
+        "jobicy": 42,
+        "remoteok": 200,
+        "workingnomads": 69,
+        "wwr": 50
       },
       "by_location": {
-        "Remote India": 7,
-        "NCR Local": 1
+        "Remote India": 14,
+        "NCR Local": 2
       },
       "by_category": {
-        "ncr": 1,
-        "remote": 7
+        "ncr": 2,
+        "remote": 14
       },
       "companies": [
+        "Camunda",
         "Neuroscale AI",
         "Reddit",
         "SentiLink",
         "SkyCell AG",
         "Stripe",
+        "Vigilbase",
         "coinbase",
         "mongodb",
         "stripe"
       ],
       "source_errors": {},
-      "new_jobs": []
+      "new_jobs": [
+        {
+          "title": "Information Security Engineer - Application Security",
+          "company": "Camunda",
+          "location": "Remote",
+          "url": "https://www.arbeitnow.com/jobs/companies/camunda/remote-information-security-engineer-application-security-60610"
+        },
+        {
+          "title": "Cloudflare Security Engineer, Asia",
+          "company": "Vigilbase",
+          "location": "Afghanistan, Armenia, Azerbaijan, Bahrain, Bangladesh, Bhutan, Brunei Darussalam, Cambodia, China, Georgia, Hong Kong, India, Indonesia, Iran, Iraq, Israel, Japan, Jordan, Kazakhstan, Kuwait, Kyrgyzstan, Lao People's Democratic Republic, Lebanon, Macao, Malaysia, Maldives, Mongolia, Myanmar, Nepal, Oman, Pakistan, Palestine, State of, Philippines, Qatar, Russian Federation, Saudi Arabia, Singapore, South Korea, Sri Lanka, Syrian Arab Republic, Taiwan, Tajikistan, Thailand, Timor-Leste, Turkey, Turkmenistan, United Arab Emirates, Uzbekistan, Vietnam, Yemen",
+          "url": "https://himalayas.app/companies/vigilbase/jobs/cloudflare-security-engineer-asia?utm_source=api"
+        }
+      ]
     }
   },
   "sent_summaries": [
